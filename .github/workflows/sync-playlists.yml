@@ -35,12 +35,12 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
-      - name: Install APK tooling (apktool, Android SDK build-tools)
+      - name: Install APK tooling (apktool)
         run: |
-          set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq apktool android-sdk-build-tools-34 >/dev/null 2>&1
+          sudo apt-get install -y -qq apktool
           echo "apktool: $(command -v apktool)"
+          # GitHub runners have Android SDK pre-installed; find build-tools
           BT_DIR=$(ls -d /usr/lib/android-sdk/build-tools/* 2>/dev/null | sort -V | tail -1)
           if [ -z "$BT_DIR" ]; then
             BT_DIR=$(ls -d /opt/android-sdk/build-tools/* 2>/dev/null | sort -V | tail -1)
@@ -49,7 +49,7 @@ jobs:
             echo "$BT_DIR" >> "$GITHUB_PATH"
             echo "build-tools: $BT_DIR"
           else
-            echo "WARNING: Android SDK build-tools not found in standard locations"
+            echo "WARNING: Android SDK build-tools not found; patch step may fail"
           fi
 
       - name: 1/3 Fetch release metadata, APK and fallback sources
