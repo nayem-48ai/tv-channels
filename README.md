@@ -5,19 +5,27 @@ WalaTV (`com.walatv.app`, <https://walatv.top/>) channel lists.
 
 A GitHub Actions workflow runs **every 6 hours** (and on manual dispatch),
 discovers the latest release/APK and fallback playlists, extracts and normalizes
-channels, and pushes fresh artifacts to this repo. Seeme only ever needs a
-stable `raw.githubusercontent.com` URL — no manual list updates.
+channels, and pushes fresh artifacts to this (private) repo **and** to a public
+distribution mirror. Seeme only ever needs a stable `raw.githubusercontent.com`
+URL — no manual list updates.
+
+> **Why a mirror?** Raw URLs on a private repository return HTTP 404 without
+> authentication. This source repo stays private; the generated `dist/` files
+> are published to the public mirror
+> [`nayem-48ai/tv-channels-dist`](https://github.com/nayem-48ai/tv-channels-dist)
+> so clients can fetch them anonymously. Never put your channel credentials in
+> client URLs — use the mirror instead.
 
 ## Consume these URLs in Seeme
 
-**Use `main` (or your default branch) exactly as shown:**
+**Use these exact raw URLs (public mirror):**
 
 | Format | Raw URL |
 |---|---|
-| JSON (recommended, structured + headers) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels/main/dist/channels.json` |
-| M3U (standard players) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels/main/dist/playlist.m3u` |
-| TXT (human readable, pipe-separated) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels/main/dist/channels.txt` |
-| Manifest (hashes + metadata) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels/main/dist/manifest.json` |
+| JSON (recommended, structured + headers) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels-dist/main/dist/channels.json` |
+| M3U (standard players) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels-dist/main/dist/playlist.m3u` |
+| TXT (human readable, pipe-separated) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels-dist/main/dist/channels.txt` |
+| Manifest (hashes + metadata) | `https://raw.githubusercontent.com/nayem-48ai/tv-channels-dist/main/dist/manifest.json` |
 
 In **Seeme**: *Settings → Custom playlists → Add M3U/URL* and paste the M3U
 URL above (or point your JSON-aware client at `channels.json`). Add up to five
@@ -30,7 +38,7 @@ custom playlists if you also keep personal lists.
 ## Download and save locally, then verify
 
 ```bash
-BASE="https://raw.githubusercontent.com/nayem-48ai/tv-channels/main/dist"
+BASE="https://raw.githubusercontent.com/nayem-48ai/tv-channels-dist/main/dist"
 
 # Download all three formats
 curl -fsSL "$BASE/channels.json" -o channels.json
@@ -113,6 +121,12 @@ settings if you prefer offline copies.
 commits when the deterministic `etag_hash` changes, so a blocked run produces
 no noisy empty commits.
 
+The final workflow step copies `dist/` into the public mirror and pushes it
+using the `MIRROR_TOKEN` repository secret (a classic PAT with `repo` scope
+stored on this private repo). It commits only when the mirrored files differ.
+If the secret is absent, the step logs a warning and keeps the previous mirror
+content rather than failing the whole sync.
+
 ### Run locally
 
 ```bash
@@ -160,3 +174,6 @@ sources/walatv_channels.m3u            # committed 601-channel seed/fallback
 sources/WALA_TV_ANALYSIS.md            # app/format reference guide
 dist/                                  # generated artifacts consumed by Seeme
 ```
+
+Public mirror: <https://github.com/nayem-48ai/tv-channels-dist> (contains only
+`dist/` + a short README; do not edit manually).

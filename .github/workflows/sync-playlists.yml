@@ -128,4 +128,33 @@ jobs:
           fi
           git commit -m "chore(playlists): sync WalaTV channels (${COUNT} channels, etag ${ETAG:0:12})"
           git push origin HEAD:${{ github.ref_name }}
-          echo "Pushed updated playlist artifacts."
+          echo "Pushed updated playlist artifacts to the private source repo."
+
+      - name: Publish dist/ to public distribution mirror
+        env:
+          MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
+          MIRROR_REPO: nayem-48ai/tv-channels-dist
+          ETAG: ${{ steps.build.outputs.etag_hash }}
+        run: |
+          set -euo pipefail
+          if [ -z "${MIRROR_TOKEN:-}" ]; then
+            echo "WARNING: MIRROR_TOKEN secret is not configured; skipping mirror publish."
+            exit 0
+          fi
+          rm -rf /tmp/wala-mirror
+          git clone --depth 1 \
+            "https://x-access-token:${MIRROR_TOKEN}@github.com/${MIRROR_REPO}.git" \
+            /tmp/wala-mirror
+          mkdir -p /tmp/wala-mirror/dist
+          cp -f dist/* /tmp/wala-mirror/dist/
+          cd /tmp/wala-mirror
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- dist
+          if git diff --cached --quiet; then
+            echo "Public mirror already up to date (etag ${ETAG:0:12})."
+            exit 0
+          fi
+          git commit -m "chore(playlists): sync from private source (etag ${ETAG:0:12})"
+          git push origin HEAD:main
+          echo "Published updated artifacts to ${MIRROR_REPO}."
