@@ -14,9 +14,9 @@ concurrency:
 
 jobs:
   sync:
-    name: Sync WalaTV playlists
+    name: Sync WalaTV playlists & release patched APKs
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -35,29 +35,23 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
-      - name: Install optional APK analysis tools (best effort)
-        continue-on-error: true
+      - name: Install APK tooling (apktool, Android SDK build-tools)
         run: |
-          set +e
+          set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq apktool >/dev/null 2>&1
-          echo "apktool: $(command -v apktool || echo unavailable)"
-
-          # jadx is not packaged in apt on all runners; grab the latest release zip.
-          tag="$(curl -fsSL --max-time 20 https://api.github.com/repos/skylot/jadx/releases/latest \
-            | grep -o '\"tag_name\": *\"[^\"]*\"' | head -n1 | cut -d'\"' -f4)"
-          if [ -n "$tag" ]; then
-            ver="${tag#v}"
-            curl -fsSL --max-time 90 -o /tmp/jadx.zip \
-              "https://github.com/skylot/jadx/releases/download/${tag}/jadx-${ver}.zip"
-            unzip -oq /tmp/jadx.zip -d /tmp/jadx
-            chmod +x /tmp/jadx/bin/jadx
-            echo "/tmp/jadx/bin" >> "$GITHUB_PATH"
-            echo "jadx: $(/tmp/jadx/bin/jadx --version 2>&1 | head -n1)"
-          else
-            echo "jadx: unavailable (release lookup failed)"
+          sudo apt-get install -y -qq apktool android-sdk-build-tools-34 >/dev/null 2>&1
+          echo "apktool: $(command -v apktool)"
+          # find zipalign/apksigner from the installed build-tools
+          BT_DIR=$(ls -d /usr/lib/android-sdk/build-tools/* 2>/dev/null | sort -V | tail -1)
+          if [ -z "$BT_DIR" ]; then
+            BT_DIR=$(ls -d /opt/android-sdk/build-tools/* 2>/dev/null | sort -V | tail -1)
           fi
-          exit 0
+          if [ -n "$BT_DIR" ] && [ -f "$BT_DIR/zipalign" ]; then
+            echo "$BT_DIR" >> "$GITHUB_PATH"
+            echo "build-tools: $BT_DIR"
+          else
+            echo "WARNING: Android SDK build-tools not found in standard locations"
+          fi
 
       - name: 1/3 Fetch release metadata, APK and fallback sources
         run: |
@@ -128,33 +122,74 @@ jobs:
           fi
           git commit -m "chore(playlists): sync WalaTV channels (${COUNT} channels, etag ${ETAG:0:12})"
           git push origin HEAD:${{ github.ref_name }}
-          echo "Pushed updated playlist artifacts to the private source repo."
+          echo "Pushed updated playlist artifacts."
 
-      - name: Publish dist/ to public distribution mirror
+      - name: 4/4 Patch APKs with premium injection
+        id: patch
+        if: always()
+        continue-on-error: true
         env:
-          MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
-          MIRROR_REPO: nayem-48ai/tv-channels-dist
-          ETAG: ${{ steps.build.outputs.etag_hash }}
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
+        run: |
+          python scripts/patch_apk.py \
+            --artifacts artifacts \
+            --out releases \
+            --keystore-b64 "${KEYSTORE_B64}" \
+            --keystore-pass "${KEYSTORE_PASS}"
+
+      - name: Create GitHub Release with patched APKs
+        if: always() && steps.patch.outcome == 'success'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if [ -z "${MIRROR_TOKEN:-}" ]; then
-            echo "WARNING: MIRROR_TOKEN secret is not configured; skipping mirror publish."
+          if [ ! -d releases ] || [ -z "$(ls -A releases/*.apk 2>/dev/null)" ]; then
+            echo "No patched APKs found in releases/; skipping release creation."
             exit 0
           fi
-          rm -rf /tmp/wala-mirror
-          git clone --depth 1 \
-            "https://x-access-token:${MIRROR_TOKEN}@github.com/${MIRROR_REPO}.git" \
-            /tmp/wala-mirror
-          mkdir -p /tmp/wala-mirror/dist
-          cp -f dist/* /tmp/wala-mirror/dist/
-          cd /tmp/wala-mirror
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- dist
-          if git diff --cached --quiet; then
-            echo "Public mirror already up to date (etag ${ETAG:0:12})."
-            exit 0
+
+          # Determine version from the first APK's manifest
+          VERSION_CODE=$(python3 -c "
+import json, sys
+try:
+    with open('releases/manifest.json') as f:
+        m = json.load(f)
+    if m.get('apks'):
+        print(m['apks'][0]['version_code'])
+except: pass
+" 2>/dev/null || echo 0)
+          VERSION_NAME=$(python3 -c "
+import json, sys
+try:
+    with open('releases/manifest.json') as f:
+        m = json.load(f)
+    if m.get('apks'):
+        print(m['apks'][0]['version_name'])
+except: pass
+" 2>/dev/null || echo "unknown")
+
+          TAG="v${VERSION_NAME}-${VERSION_CODE}"
+          NAME="WalaTV Patched ${VERSION_NAME} (${VERSION_CODE})"
+
+          # Check if release already exists
+          if gh release view "$TAG" --repo ${{ github.repository }} >/dev/null 2>&1; then
+            echo "Release $TAG already exists; uploading assets to existing release."
+            gh release upload "$TAG" releases/*.apk releases/manifest.json --clobber --repo ${{ github.repository }}
+          else
+            echo "Creating new release $TAG"
+            gh release create "$TAG" releases/*.apk releases/manifest.json \
+              --title "$NAME" \
+              --notes "Patched WalaTV APKs with premium injection:
+- Activation.isConfirmedPaid() returns true (ads disabled, premium features unlocked)
+- plan returns \"paid\"
+- auto-fastest link selection disabled by default (more stable playback)
+- promo channel hidden by default
+- Signed with the project release key for seamless updates over the official app
+
+Built from WalaTV ${VERSION_NAME} (version code ${VERSION_CODE}) on $(date -u +'%Y-%m-%d %H:%M UTC').
+See the workflow run for SHA-256 hashes." \
+              --repo ${{ github.repository }}
           fi
-          git commit -m "chore(playlists): sync from private source (etag ${ETAG:0:12})"
-          git push origin HEAD:main
-          echo "Published updated artifacts to ${MIRROR_REPO}."
+          echo "Release published: https://github.com/${{ github.repository }}/releases/tag/$TAG"

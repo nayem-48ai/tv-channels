@@ -1,0 +1,33 @@
+{
+  "apks": [
+    {
+      "name": "walatv_pages_dev_WalaTV",
+      "original": "/root/work/tv-channels/artifacts/apks/walatv_pages_dev_WalaTV.apk",
+      "patched": "/root/work/tv-channels/releases/walatv_pages_dev_WalaTV-patched.apk",
+      "sha256": "2287456e5b07c793804667af84cecdc476dd3fa7f33a81bb49c48d6a03eb288b",
+      "size": 9244242,
+      "version_code": 0,
+      "version_name": "unknown"
+    },
+    {
+      "name": "walatv_top_WalaTV-Lite",
+      "original": "/root/work/tv-channels/artifacts/apks/walatv_top_WalaTV-Lite.apk",
+      "patched": "/root/work/tv-channels/releases/walatv_top_WalaTV-Lite-patched.apk",
+      "sha256": "9f4918a07ba283a4aa23c982e562775ee887a4eeb4f3f7d03261cdc51ee23d37",
+      "size": 6654780,
+      "version_code": 0,
+      "version_name": "unknown"
+    },
+    {
+      "name": "walatv_top_WalaTV",
+      "original": "/root/work/tv-channels/artifacts/apks/walatv_top_WalaTV.apk",
+      "patched": "/root/work/tv-channels/releases/walatv_top_WalaTV-patched.apk",
+      "sha256": "188589e5131653908cf6bed4b14c9cd30967bde79d87f607a9b0a2020b9ee1b0",
+      "size": 9244249,
+      "version_code": 0,
+      "version_name": "unknown"
+    }
+  ],
+  "generated_at": "2026-12-19T11:05:34Z",
+  "notes": "These APKs are patched versions of the official WalaTV releases. Changes: Activation.isConfirmedPaid() returns true (premium/ad-free), plan returns \"paid\", auto-fastest disabled by default, promo channel hidden. Signed with the project's release key for seamless updates over the official app."
+}
