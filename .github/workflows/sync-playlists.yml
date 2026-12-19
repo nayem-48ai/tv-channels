@@ -138,7 +138,7 @@ jobs:
             --keystore-pass "${KEYSTORE_PASS}"
 
       - name: Create GitHub Release with patched APKs
-        if: always() && steps.patch.outcome == 'success'
+        if: always() && success()
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
