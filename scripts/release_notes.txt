@@ -1,0 +1,9 @@
+Patched WalaTV APKs with premium injection:
+* Activation.isConfirmedPaid() returns true (ads disabled, premium features unlocked)
+* plan returns "paid"
+* auto-fastest link selection disabled by default (more stable playback)
+* promo channel hidden by default
+* Signed with the project release key for seamless updates over the official app
+
+Built from WalaTV ${VERSION_NAME} (version code ${VERSION_CODE}) on $(date -u +'%Y-%m-%d %H:%M UTC').
+See the workflow run for SHA-256 hashes.

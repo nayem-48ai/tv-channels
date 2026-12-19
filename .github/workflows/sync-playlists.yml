@@ -41,7 +41,6 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq apktool android-sdk-build-tools-34 >/dev/null 2>&1
           echo "apktool: $(command -v apktool)"
-          # find zipalign/apksigner from the installed build-tools
           BT_DIR=$(ls -d /usr/lib/android-sdk/build-tools/* 2>/dev/null | sort -V | tail -1)
           if [ -z "$BT_DIR" ]; then
             BT_DIR=$(ls -d /opt/android-sdk/build-tools/* 2>/dev/null | sort -V | tail -1)
@@ -150,30 +149,14 @@ jobs:
             exit 0
           fi
 
-          # Determine version from the first APK's manifest
-          VERSION_CODE=$(python3 -c "
-import json, sys
-try:
-    with open('releases/manifest.json') as f:
-        m = json.load(f)
-    if m.get('apks'):
-        print(m['apks'][0]['version_code'])
-except: pass
-" 2>/dev/null || echo 0)
-          VERSION_NAME=$(python3 -c "
-import json, sys
-try:
-    with open('releases/manifest.json') as f:
-        m = json.load(f)
-    if m.get('apks'):
-        print(m['apks'][0]['version_name'])
-except: pass
-" 2>/dev/null || echo "unknown")
+          python scripts/get_version.py --export > /tmp/version.env
+          . /tmp/version.env
 
           TAG="v${VERSION_NAME}-${VERSION_CODE}"
           NAME="WalaTV Patched ${VERSION_NAME} (${VERSION_CODE})"
 
-          # Check if release already exists
+          RELEASE_NOTES=$(cat scripts/release_notes.txt | sed "s/\${VERSION_NAME}/${VERSION_NAME}/g; s/\${VERSION_CODE}/${VERSION_CODE}/g")
+
           if gh release view "$TAG" --repo ${{ github.repository }} >/dev/null 2>&1; then
             echo "Release $TAG already exists; uploading assets to existing release."
             gh release upload "$TAG" releases/*.apk releases/manifest.json --clobber --repo ${{ github.repository }}
@@ -181,15 +164,7 @@ except: pass
             echo "Creating new release $TAG"
             gh release create "$TAG" releases/*.apk releases/manifest.json \
               --title "$NAME" \
-              --notes "Patched WalaTV APKs with premium injection:
-- Activation.isConfirmedPaid() returns true (ads disabled, premium features unlocked)
-- plan returns \"paid\"
-- auto-fastest link selection disabled by default (more stable playback)
-- promo channel hidden by default
-- Signed with the project release key for seamless updates over the official app
-
-Built from WalaTV ${VERSION_NAME} (version code ${VERSION_CODE}) on $(date -u +'%Y-%m-%d %H:%M UTC').
-See the workflow run for SHA-256 hashes." \
+              --notes "${RELEASE_NOTES}" \
               --repo ${{ github.repository }}
           fi
           echo "Release published: https://github.com/${{ github.repository }}/releases/tag/$TAG"
