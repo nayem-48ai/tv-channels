@@ -136,6 +136,8 @@ jobs:
             --out releases \
             --keystore-b64 "${KEYSTORE_B64}" \
             --keystore-pass "${KEYSTORE_PASS}"
+          echo "=== Patch step output ==="
+          ls -la releases/
 
       - name: Create GitHub Release with patched APKs
         if: always() && success()
