@@ -55,8 +55,9 @@ def emit_output(path: str, values: dict[str, str]) -> None:
 def merge_channels(raw: list[dict[str, Any]], log: Any) -> list[dict[str, Any]]:
     merged: dict[tuple[str, str], dict[str, Any]] = {}
     order: list[tuple[str, str]] = []
+    first_seen_index: dict[tuple[str, str], int] = {}
 
-    for item in raw:
+    for idx, item in enumerate(raw):
         name = str(item.get("name") or "").strip()
         group = str(item.get("group") or "Uncategorized").strip() or "Uncategorized"
         if not name:
@@ -86,6 +87,7 @@ def merge_channels(raw: list[dict[str, Any]], log: Any) -> list[dict[str, Any]]:
 
         if key not in merged:
             order.append(key)
+            first_seen_index[key] = idx
             merged[key] = {
                 "name": name, "group": group, "category": category,
                 "logo": logo, "web_only": web_only,
@@ -121,8 +123,9 @@ def merge_channels(raw: list[dict[str, Any]], log: Any) -> list[dict[str, Any]]:
         ch["id"] = f"{slug_id(ch['name'])}-{digest}"
         result.append(ch)
 
-    result.sort(key=lambda c: (normalize_name(c["group"]), normalize_name(c["name"])))
-    log.info("Deduplicated %d raw channel(s) -> %d unique channel(s)", len(raw), len(result))
+    # Preserve original M3U order (first-seen index) instead of alphabetical sorting
+    result.sort(key=lambda c: first_seen_index.get((normalize_name(c["name"]), normalize_name(c["group"])), 999999))
+    log.info("Deduplicated %d raw channel(s) -> %d unique channel(s) (preserving M3U order)", len(raw), len(result))
     return result
 
 
