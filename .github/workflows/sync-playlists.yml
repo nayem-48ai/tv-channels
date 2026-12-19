@@ -144,6 +144,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          echo "Checking releases directory..."
+          ls -la releases/ 2>/dev/null || echo "releases/ directory not found"
           if [ ! -d releases ] || [ -z "$(ls -A releases/*.apk 2>/dev/null)" ]; then
             echo "No patched APKs found in releases/; skipping release creation."
             exit 0
