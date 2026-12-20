@@ -52,7 +52,7 @@ jobs:
             echo "WARNING: Android SDK build-tools not found; patch step may fail"
           fi
 
-      - name: 1/3 Fetch release metadata, APK and fallback sources
+      - name: 1/6 Fetch release metadata, APK and fallback sources
         run: |
           python scripts/fetch_source.py \
             --artifacts artifacts \
@@ -60,14 +60,14 @@ jobs:
             --timeout 20 \
             --retries 3
 
-      - name: 2/3 Extract and normalize channels
+      - name: 2/6 Extract and normalize channels
         run: |
           python scripts/extract_channels.py \
             --artifacts artifacts \
             --seed-dir sources \
             --apk-timeout 120
 
-      - name: 2.5/3 Probe stream health (healthy links first)
+      - name: 3/6 Probe stream health (healthy links first)
         run: |
           python scripts/probe_streams.py \
             --input artifacts/extracted_channels.json \
@@ -75,7 +75,7 @@ jobs:
             --workers 32 \
             --timeout 6
 
-      - name: 3/3 Build playlists (guarded)
+      - name: 4/6 Build playlists (guarded)
         id: build
         run: |
           python scripts/build_playlists.py \
@@ -142,10 +142,9 @@ jobs:
           git push origin HEAD:${{ github.ref_name }}
           echo "Pushed updated playlist artifacts."
 
-      - name: 4/4 Patch APKs with premium injection
+      - name: 5/6 Patch APKs with premium injection
         id: patch
-        if: always()
-        continue-on-error: true
+        if: success()
         env:
           KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
           KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
@@ -156,17 +155,16 @@ jobs:
             --keystore-b64 "${KEYSTORE_B64}" \
             --keystore-pass "${KEYSTORE_PASS}"
 
-      - name: Create GitHub Release with patched APKs
-        if: always() && success()
-        continue-on-error: true
+      - name: 6/6 Create GitHub Release with patched APKs
+        if: success()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           if [ ! -d releases ] || [ -z "$(ls -A releases/*.apk 2>/dev/null)" ]; then
-            echo "No patched APKs found in releases/; skipping release creation."
-            echo "This is expected when KEYSTORE_B64 secret is not configured."
-            exit 0
+            echo "::error::No patched APKs found in releases/ - cannot publish a release."
+            echo "Check that KEYSTORE_B64 and KEYSTORE_PASS secrets are configured."
+            exit 1
           fi
 
           python scripts/get_version.py --export > /tmp/version.env

@@ -10,6 +10,14 @@ stable `raw.githubusercontent.com` URL — no manual list updates.
 
 This repo is **public**; raw URLs work anonymously.
 
+Every run (scheduled or manual) performs the **whole** loop, unattended:
+download the newest WalaTV APK(s) → extract all channels and every server →
+health-probe and order the servers (working first, all kept) → publish the
+playlists → patch/inject premium into every APK → sign and upload the patched
+APKs to the GitHub Release `v<version>-<code>`. The patch and release steps are
+required: if they fail, the workflow fails loudly instead of silently skipping
+them.
+
 ## Consume these URLs in Seeme
 
 **Use these exact raw URLs (this repository):**
