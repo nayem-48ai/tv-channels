@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import sys
 from collections import Counter
 from typing import Any
@@ -49,6 +50,12 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def canonical_name(value: str) -> str:
+    """Fold fallback-list server variants like 'Jamuna TV (S2)' into the channel."""
+    name = normalize_name(value)
+    return re.sub(r"\s*\(s\d+\)\s*$", "", name).strip()
+
+
 def wala_universe(path: str, log: Any) -> set[str]:
     """Names in the embedded WalaTV list = the app's own channel universe.
 
@@ -63,7 +70,7 @@ def wala_universe(path: str, log: Any) -> set[str]:
     except OSError as exc:
         log.warning("Cannot read universe file %s: %s", path, exc)
         return set()
-    names = {normalize_name(ch["name"]) for ch in parse_m3u(text, source="universe")}
+    names = {canonical_name(ch["name"]) for ch in parse_m3u(text, source="universe")}
     log.info("WalaTV universe: %d channel name(s) from %s", len(names), path)
     return names
 
@@ -95,7 +102,7 @@ def merge_channels(raw: list[dict[str, Any]], log: Any,
         group = str(item.get("group") or "Uncategorized").strip() or "Uncategorized"
         if not name:
             continue
-        key = normalize_name(name)
+        key = canonical_name(name)
         if universe is not None and key not in universe:
             skipped += 1
             continue
@@ -160,7 +167,7 @@ def merge_channels(raw: list[dict[str, Any]], log: Any,
         result.append(ch)
 
     # Preserve original M3U order (first-seen index) instead of alphabetical sorting
-    result.sort(key=lambda c: first_seen_index.get(normalize_name(c["name"]), 999999))
+    result.sort(key=lambda c: first_seen_index.get(canonical_name(c["name"]), 999999))
     log.info("Deduplicated %d raw channel(s) -> %d unique WalaTV channel(s) "
              "(%d non-Wala entries ignored; preserving M3U order)", len(raw), len(result), skipped)
     return result
