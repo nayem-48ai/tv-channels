@@ -97,17 +97,32 @@ settings if you prefer offline copies.
    User-Agent, retries + exponential backoff, timeouts, a hard byte cap and
    conditional `If-None-Match` requests. Discovers APK and playlist links,
    downloads APKs **only** to `artifacts/` (never committed; gitignored), and
-   SHA-256 logs everything into `artifacts/source_meta.json`.
+   SHA-256 logs everything into `artifacts/source_meta.json`. It now fetches
+   **every playlist the app actually uses**: the curated WalaTV endpoints, the
+   two GitHub fallback lists embedded in the DEX (`shakil951/PlaylistCheck`
+   `combined_playlist.m3u` and `srhady/toffee-bd` `toffee_playlist.m3u`), and
+   the app's `DEFAULT_SOURCES` (iptv-org `bd`, `in`, `sports`). Host prefixes
+   keep same-named files from different hosts from overwriting each other.
 2. **`scripts/extract_channels.py`** — parses committed seed sources in
    `sources/`, downloaded M3U/TXT files, and any channel list embedded in the
    APK (safe zip parsing, optional `apktool`/`jadx` when installed in CI).
    Understands `tvg-logo`, `tvg-id`, `group-title`, `x-cat`, `x-web`,
    `x-backup*` (1–5), `x-link-labels`, `x-referer`, `x-origin` and
-   `#EXTVLCOPT` headers.
-3. **`scripts/build_playlists.py`** — validates URLs, deduplicates by
-   normalized name + group, merges backups, re-applies `Referer`/`Origin`
-   headers to every stream, then writes `channels.json`, `playlist.m3u`,
-   `channels.txt` and `manifest.json`.
+   `#EXTVLCOPT` headers. In addition to the embedded
+   `assets/channels.m3u`, `sources/wala_app_extra.m3u` reproduces the 16
+   channels/servers that are **hardcoded in the app's DEX**
+   (`PlaylistRepository.EXTRA_BD`). Those are the "X"/extra links — for
+   example Somoy TV's `tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8`
+   and `103.135.253.32:8080/SOMOY-TV/index.m3u8` — which never appear in the
+   M3U and were the reason only 3 servers showed up in Seeme.
+3. **`scripts/build_playlists.py`** — validates URLs, keeps WalaTV's own
+   channel universe (the names in `sources/walatv_channels.m3u`) and merges
+   **all** servers for each channel by normalized name (the same channel can
+   appear under `News`, `Bangla` and `Live Action` in different sources).
+   Fallback lists therefore add servers, not unrelated channels. It re-applies
+   `Referer`/`Origin` headers to every stream, then writes `channels.json`,
+   `playlist.m3u`, `channels.txt` and `manifest.json`. Use `--all-channels` to
+   publish every channel from every source instead.
 
 **Guardrail:** if extraction yields 0 channels or a source is blocked
 (WAF/geo-block/obfuscation), the builder logs the failure and **does not touch

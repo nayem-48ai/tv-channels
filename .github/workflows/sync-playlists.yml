@@ -72,7 +72,8 @@ jobs:
         run: |
           python scripts/build_playlists.py \
             --input artifacts/extracted_channels.json \
-            --dist dist
+            --dist dist \
+            --universe-file sources/walatv_channels.m3u
 
       - name: Verify last-known-good artifacts
         run: |
@@ -93,6 +94,14 @@ jobs:
           if count != manifest.get("channel_count"):
               sys.exit("FATAL: channel count mismatch between channels.json and manifest.json")
           print(f"Verified {count} channels; etag={manifest.get('etag_hash','')[:16]}")
+          by_count = sorted(channels["channels"], key=lambda c: len(c["streams"]), reverse=True)
+          for ch in by_count[:5]:
+              print(f"  {ch['name']}: {len(ch['streams'])} server(s)")
+          somoy = [c for c in channels["channels"] if c["name"].strip().casefold() == "somoy tv"]
+          if somoy:
+              print(f"  Somoy TV server check: {len(somoy[0]['streams'])} server(s)")
+          else:
+              print("  WARNING: Somoy TV missing from built playlist")
           PY
 
       - name: Upload diagnostic artifacts

@@ -39,10 +39,20 @@ KNOWN_APKS = [
     "https://walatv.top/WalaTV-Lite.apk",
 ]
 KNOWN_PLAYLISTS = [
+    # Curated WalaTV playlists (the app tries these first, in this order).
     "https://walatv.pages.dev/channels.m3u",
     "https://walatv.top/channels.m3u",
     "https://walatv.pages.dev/channels.txt",
     "https://walatv.top/channels.txt",
+    # Fallback playlists hardcoded in the app's DEX (PlaylistRepository).
+    # These are the sources that supply the extra "X"/backup servers for
+    # channels such as Somoy TV alongside the embedded assets/channels.m3u.
+    "https://raw.githubusercontent.com/shakil951/PlaylistCheck/refs/heads/main/combined_playlist.m3u",
+    "https://raw.githubusercontent.com/srhady/toffee-bd/refs/heads/main/toffee_playlist.m3u",
+    # DEFAULT_SOURCES from the app (used when the curated list is unavailable).
+    "https://iptv-org.github.io/iptv/countries/bd.m3u",
+    "https://iptv-org.github.io/iptv/countries/in.m3u",
+    "https://iptv-org.github.io/iptv/categories/sports.m3u",
 ]
 VERSION_ENDPOINTS = [
     "https://walatv.top/version.json",
@@ -169,11 +179,16 @@ def main() -> int:
                 meta["errors"].append(f"{url}: {result.error}")
 
     # 4) Download fallback playlists (M3U/TXT) into artifacts/remote.
-    for url in playlist_urls[:12]:
-        name = os.path.basename(urllib.parse.urlparse(url).path)
+    for url in playlist_urls[:16]:
+        parsed = urllib.parse.urlparse(url)
+        name = os.path.basename(parsed.path)
         name = re.sub(r"[^A-Za-z0-9._-]", "_", name) or "remote_playlist.m3u"
         if not name.lower().endswith((".m3u", ".m3u8", ".txt")):
             name += ".m3u"
+        # Prefix the host so two hosts serving channels.m3u never overwrite
+        # each other in artifacts/remote (we want every server, not just one).
+        host = re.sub(r"[^A-Za-z0-9_-]", "_", parsed.netloc)
+        name = f"{host}__{name}"
         dest = os.path.join(remote_dir, name)
         prior = next((p for p in previous.get("playlists", []) if p.get("url") == url), None)
         etag = (prior.get("etag") or "").strip() if prior else ""

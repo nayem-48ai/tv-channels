@@ -25,6 +25,7 @@ from common import (  # noqa: E402
     configure_logging,
     normalize_name,
     normalize_url,
+    parse_m3u,
     sha256_bytes,
     sha256_file,
     slug_id,
@@ -41,7 +42,30 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--input", default="artifacts/extracted_channels.json")
     parser.add_argument("--dist", default="dist")
     parser.add_argument("--github-output", default=os.environ.get("GITHUB_OUTPUT", ""))
+    parser.add_argument("--universe-file", default="sources/walatv_channels.m3u",
+                        help="committed WalaTV list defining which channels to publish")
+    parser.add_argument("--all-channels", action="store_true",
+                        help="publish every channel from every source (not just WalaTV channels)")
     return parser.parse_args()
+
+
+def wala_universe(path: str, log: Any) -> set[str]:
+    """Names in the embedded WalaTV list = the app's own channel universe.
+
+    Remote fallback lists (iptv-org, combined, toffee) are used to add servers
+    to these channels, not to add unrelated channels that WalaTV never shipped.
+    """
+    if not path or not os.path.isfile(path):
+        return set()
+    try:
+        with open(path, "r", encoding="utf-8", errors="replace") as fh:
+            text = fh.read()
+    except OSError as exc:
+        log.warning("Cannot read universe file %s: %s", path, exc)
+        return set()
+    names = {normalize_name(ch["name"]) for ch in parse_m3u(text, source="universe")}
+    log.info("WalaTV universe: %d channel name(s) from %s", len(names), path)
+    return names
 
 
 def emit_output(path: str, values: dict[str, str]) -> None:
@@ -52,17 +76,29 @@ def emit_output(path: str, values: dict[str, str]) -> None:
             fh.write(f"{key}={value}\n")
 
 
-def merge_channels(raw: list[dict[str, Any]], log: Any) -> list[dict[str, Any]]:
-    merged: dict[tuple[str, str], dict[str, Any]] = {}
-    order: list[tuple[str, str]] = []
-    first_seen_index: dict[tuple[str, str], int] = {}
+def merge_channels(raw: list[dict[str, Any]], log: Any,
+                   universe: set[str] | None = None) -> list[dict[str, Any]]:
+    """Merge every source into one entry per channel name.
+
+    Keying on the normalized name (not name+group) is deliberate: the same
+    WalaTV channel appears under "News" in the embedded list, under "Bangla"
+    in the fallback list and under "Live Action" in the toffee list.  All of
+    those servers belong to one channel, so they must be merged into it.
+    """
+    merged: dict[str, dict[str, Any]] = {}
+    order: list[str] = []
+    first_seen_index: dict[str, int] = {}
+    skipped = 0
 
     for idx, item in enumerate(raw):
         name = str(item.get("name") or "").strip()
         group = str(item.get("group") or "Uncategorized").strip() or "Uncategorized"
         if not name:
             continue
-        key = (normalize_name(name), normalize_name(group))
+        key = normalize_name(name)
+        if universe is not None and key not in universe:
+            skipped += 1
+            continue
         streams = item.get("streams") or []
         cleaned: list[dict[str, Any]] = []
         for stream in streams:
@@ -119,13 +155,14 @@ def merge_channels(raw: list[dict[str, Any]], log: Any) -> list[dict[str, Any]]:
                 stream["headers"]["Referer"] = referer
             if origin:
                 stream["headers"]["Origin"] = origin
-        digest = hashlib.sha256(key[0].encode("utf-8") + b"|" + key[1].encode("utf-8")).hexdigest()[:8]
+        digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:8]
         ch["id"] = f"{slug_id(ch['name'])}-{digest}"
         result.append(ch)
 
     # Preserve original M3U order (first-seen index) instead of alphabetical sorting
-    result.sort(key=lambda c: first_seen_index.get((normalize_name(c["name"]), normalize_name(c["group"])), 999999))
-    log.info("Deduplicated %d raw channel(s) -> %d unique channel(s) (preserving M3U order)", len(raw), len(result))
+    result.sort(key=lambda c: first_seen_index.get(normalize_name(c["name"]), 999999))
+    log.info("Deduplicated %d raw channel(s) -> %d unique WalaTV channel(s) "
+             "(%d non-Wala entries ignored; preserving M3U order)", len(raw), len(result), skipped)
     return result
 
 
@@ -233,7 +270,8 @@ def main() -> int:
         return 0
 
     raw = extracted.get("channels") or []
-    channels = merge_channels(raw, log)
+    universe = None if args.all_channels else wala_universe(args.universe_file, log)
+    channels = merge_channels(raw, log, universe)
 
     if not channels:
         log.error("BUILD GUARDRAIL: 0 valid channels after parsing/validation. "
