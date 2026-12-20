@@ -115,13 +115,18 @@ settings if you prefer offline copies.
    example Somoy TV's `tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8`
    and `103.135.253.32:8080/SOMOY-TV/index.m3u8` — which never appear in the
    M3U and were the reason only 3 servers showed up in Seeme.
-3. **`scripts/build_playlists.py`** — validates URLs, keeps WalaTV's own
+3. **`scripts/probe_streams.py`** — checks every unique stream URL with a tiny
+   ranged GET (parallel, short timeout) and writes `artifacts/stream_health.json`.
+   This replaces the app's "auto-fastest" behaviour for plain M3U clients:
+   working links are listed first, dead ones last, and nothing is removed.
+4. **`scripts/build_playlists.py`** — validates URLs, keeps WalaTV's own
    channel universe (the names in `sources/walatv_channels.m3u`) and merges
    **all** servers for each channel by normalized name (the same channel can
    appear under `News`, `Bangla` and `Live Action` in different sources).
    Fallback lists therefore add servers, not unrelated channels. It re-applies
-   `Referer`/`Origin` headers to every stream, then writes `channels.json`,
-   `playlist.m3u`, `channels.txt` and `manifest.json`. Use `--all-channels` to
+   `Referer`/`Origin` headers to every stream, sorts servers by the health map
+   (`--stream-health`), then writes `channels.json`, `playlist.m3u`,
+   `channels.txt` and `manifest.json`. Use `--all-channels` to
    publish every channel from every source instead.
 
 **Guardrail:** if extraction yields 0 channels or a source is blocked

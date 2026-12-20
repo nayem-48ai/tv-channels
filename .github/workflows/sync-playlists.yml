@@ -67,13 +67,22 @@ jobs:
             --seed-dir sources \
             --apk-timeout 120
 
+      - name: 2.5/3 Probe stream health (healthy links first)
+        run: |
+          python scripts/probe_streams.py \
+            --input artifacts/extracted_channels.json \
+            --out artifacts/stream_health.json \
+            --workers 32 \
+            --timeout 6
+
       - name: 3/3 Build playlists (guarded)
         id: build
         run: |
           python scripts/build_playlists.py \
             --input artifacts/extracted_channels.json \
             --dist dist \
-            --universe-file sources/walatv_channels.m3u
+            --universe-file sources/walatv_channels.m3u \
+            --stream-health artifacts/stream_health.json
 
       - name: Verify last-known-good artifacts
         run: |
@@ -112,6 +121,7 @@ jobs:
           path: |
             artifacts/source_meta.json
             artifacts/extracted_channels.json
+            artifacts/stream_health.json
           if-no-files-found: warn
           retention-days: 7
 

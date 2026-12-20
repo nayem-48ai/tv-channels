@@ -45,9 +45,48 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--github-output", default=os.environ.get("GITHUB_OUTPUT", ""))
     parser.add_argument("--universe-file", default="sources/walatv_channels.m3u",
                         help="committed WalaTV list defining which channels to publish")
+    parser.add_argument("--stream-health", default="",
+                        help="JSON from probe_streams.py; healthy links are listed first")
     parser.add_argument("--all-channels", action="store_true",
                         help="publish every channel from every source (not just WalaTV channels)")
     return parser.parse_args()
+
+
+def load_stream_health(path: str, log: Any) -> dict[str, dict[str, Any]]:
+    if not path:
+        return {}
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            data = json.load(fh)
+        entries = data.get("entries") or {}
+        log.info("Stream health map: %d healthy / %d checked from %s",
+                 sum(1 for e in entries.values() if e.get("ok")), len(entries), path)
+        return entries
+    except (OSError, json.JSONDecodeError, AttributeError) as exc:
+        log.warning("Cannot read stream health map %s (%s); keeping source order", path, exc)
+        return {}
+
+
+def order_streams(streams: list[dict[str, Any]], health: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    """Working links first (fastest first), unknown next, dead links last.
+
+    Every URL stays in the playlist — only the order changes.  Unprobed URLs
+    are treated as unknown so a failed probe never silently drops a server.
+    """
+    indexed = list(enumerate(streams))
+
+    def rank(item: tuple[int, dict[str, Any]]) -> tuple[int, int, int]:
+        index, stream = item
+        record = health.get(stream["url"])
+        if record is None:
+            return (1, 0, index)  # unknown: keep original position within tier
+        if record.get("ok"):
+            return (0, int(record.get("ms") or 0), index)
+        if record.get("status") is not None:
+            return (2, int(record["status"]), index)  # real HTTP error: last
+        return (1, 0, index)  # DNS/timeout from the CI region: keep position
+
+    return [stream for _index, stream in sorted(indexed, key=rank)]
 
 
 def canonical_name(value: str) -> str:
@@ -84,7 +123,8 @@ def emit_output(path: str, values: dict[str, str]) -> None:
 
 
 def merge_channels(raw: list[dict[str, Any]], log: Any,
-                   universe: set[str] | None = None) -> list[dict[str, Any]]:
+                   universe: set[str] | None = None,
+                   health: dict[str, dict[str, Any]] | None = None) -> list[dict[str, Any]]:
     """Merge every source into one entry per channel name.
 
     Keying on the normalized name (not name+group) is deliberate: the same
@@ -162,6 +202,8 @@ def merge_channels(raw: list[dict[str, Any]], log: Any,
                 stream["headers"]["Referer"] = referer
             if origin:
                 stream["headers"]["Origin"] = origin
+        if health:
+            ch["streams"] = order_streams(ch["streams"], health)
         digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:8]
         ch["id"] = f"{slug_id(ch['name'])}-{digest}"
         result.append(ch)
@@ -278,7 +320,8 @@ def main() -> int:
 
     raw = extracted.get("channels") or []
     universe = None if args.all_channels else wala_universe(args.universe_file, log)
-    channels = merge_channels(raw, log, universe)
+    health = load_stream_health(args.stream_health, log)
+    channels = merge_channels(raw, log, universe, health)
 
     if not channels:
         log.error("BUILD GUARDRAIL: 0 valid channels after parsing/validation. "
