@@ -28,13 +28,154 @@ from common import (  # noqa: E402
     atomic_write_json,
     configure_logging,
     iter_source_files,
+    normalize_name,
     parse_m3u,
     parse_txt_channels,
     read_text_file,
     utc_now_iso,
 )
+from wala_hardcoded import extract_toffee_hardcoded  # noqa: E402
 
 URL_IN_BYTES = re.compile(rb"https?://[^\x00-\x20\"'<>\\\]]{8,500}")
+TOFFEE_SLUG_RE = re.compile(r"/cdn/live/([a-z0-9_]+)/")
+
+
+def _canonical_name(value: str) -> str:
+    name = normalize_name(value)
+    return re.sub(r"\s*\(s\d+\)\s*$", "", name).strip()
+
+
+def _load_remote_playlists(artifacts: str, filename_part: str, log: Any) -> list[dict[str, Any]]:
+    remote_dir = os.path.join(artifacts, "remote")
+    channels: list[dict[str, Any]] = []
+    if not os.path.isdir(remote_dir):
+        return channels
+    for name in sorted(os.listdir(remote_dir)):
+        if filename_part not in name or not name.lower().endswith((".m3u", ".m3u8")):
+            continue
+        path = os.path.join(remote_dir, name)
+        try:
+            text = read_text_file(path)
+        except OSError as exc:
+            log.warning("Cannot read remote playlist %s: %s", path, exc)
+            continue
+        if "#EXTINF" in text:
+            channels.extend(parse_m3u(text, source=os.path.relpath(path)))
+    return channels
+
+
+def apk_hardcoded_channels(apk_path: str, artifacts: str, log: Any) -> list[dict[str, Any]]:
+    """Build channel records from hardcoded ToffeeLinks metadata in the APK DEX.
+
+    This mirrors WalaTV 1.43+ behavior:
+      * NewSpec entries become new channels when their toffee slug exists in the
+        freshly downloaded toffee_playlist.m3u.
+      * SlugTarget entries inject/attach the matching toffee stream link (and its
+        label) onto the named existing channel.
+      * combined_aliases attach combined_playlist.m3u streams to alias targets.
+    """
+    meta = extract_toffee_hardcoded(apk_path)
+    new_specs = meta.get("new_specs") or []
+    slug_targets = meta.get("slug_targets") or []
+    aliases = meta.get("combined_aliases") or {}
+    if not (new_specs or slug_targets or aliases):
+        return []
+
+    toffee_channels = _load_remote_playlists(artifacts, "toffee_playlist.m3u", log)
+    by_slug: dict[str, dict[str, Any]] = {}
+    for ch in toffee_channels:
+        for src in ch.get("streams") or []:
+            match = TOFFEE_SLUG_RE.search(str(src.get("url") or ""))
+            if match:
+                by_slug.setdefault(match.group(1), ch)
+                break
+
+    apk_name = os.path.basename(apk_path)
+    out: list[dict[str, Any]] = []
+    emitted_new = 0
+    emitted_injected = 0
+
+    for spec in new_specs:
+        slug = str(spec.get("slug") or "")
+        src_ch = by_slug.get(slug)
+        if not src_ch:
+            continue
+        out.append({
+            "name": str(spec.get("name") or src_ch["name"]).strip(),
+            "group": str(spec.get("group") or src_ch.get("group") or "Uncategorized").strip(),
+            "category": str(spec.get("source") or src_ch.get("category") or "int").strip(),
+            "logo": src_ch.get("logo") or "",
+            "tvg_id": "",
+            "web_only": False,
+            "referer": src_ch.get("referer") or "",
+            "origin": src_ch.get("origin") or "",
+            "streams": [dict(s) for s in src_ch.get("streams") or []],
+            "source": f"apk_hardcoded_new:{apk_name}",
+        })
+        emitted_new += 1
+
+    for target in slug_targets:
+        slug = str(target.get("slug") or "")
+        src_ch = by_slug.get(slug)
+        channel_name = str(target.get("channel") or "").strip()
+        if not src_ch or not channel_name:
+            continue
+        label = str(target.get("label") or "").strip()
+        streams = []
+        for idx, src in enumerate(src_ch.get("streams") or []):
+            stream_copy = dict(src)
+            if idx == 0:
+                stream_copy["label"] = label or stream_copy.get("label") or "Primary"
+            streams.append(stream_copy)
+        if not streams:
+            continue
+        out.append({
+            "name": channel_name,
+            "group": str(src_ch.get("group") or "Uncategorized").strip(),
+            "category": str(src_ch.get("category") or "int").strip(),
+            "logo": src_ch.get("logo") or "",
+            "tvg_id": "",
+            "web_only": False,
+            "referer": src_ch.get("referer") or "",
+            "origin": src_ch.get("origin") or "",
+            "streams": streams,
+            "source": f"apk_hardcoded_slug:{apk_name}",
+        })
+        emitted_injected += 1
+
+    if aliases:
+        combined = _load_remote_playlists(artifacts, "combined_playlist.m3u", log)
+        by_name: dict[str, dict[str, Any]] = {}
+        for ch in combined:
+            key = _canonical_name(str(ch.get("name") or ""))
+            if key:
+                by_name.setdefault(key, ch)
+        for alias_src, alias_dst in aliases.items():
+            src_ch = by_name.get(_canonical_name(str(alias_src)))
+            dst_name = str(alias_dst or "").strip()
+            if not src_ch or not dst_name or str(alias_src).strip() == dst_name:
+                continue
+            out.append({
+                "name": dst_name,
+                "group": str(src_ch.get("group") or "Uncategorized").strip(),
+                "category": str(src_ch.get("category") or "int").strip(),
+                "logo": src_ch.get("logo") or "",
+                "tvg_id": "",
+                "web_only": False,
+                "referer": src_ch.get("referer") or "",
+                "origin": src_ch.get("origin") or "",
+                "streams": [dict(s) for s in src_ch.get("streams") or []],
+                "source": f"apk_hardcoded_combined:{apk_name}",
+            })
+            emitted_injected += 1
+
+    log.info(
+        "APK hardcoded ToffeeLinks %s: %d NewSpec, %d SlugTarget, %d alias(es) -> "
+        "emitted %d new-channel + %d injected-link record(s) (%d toffee slug(s) matched)",
+        apk_name, len(new_specs), len(slug_targets), len(aliases),
+        emitted_new, emitted_injected, len(by_slug),
+    )
+    return out
 
 
 def parse_args() -> argparse.Namespace:
@@ -193,6 +334,7 @@ def main() -> int:
             channels.extend(apktool_playlists(apk_path, artifacts, args.apk_timeout, log))
             extra, urls = jadx_playlists(apk_path, artifacts, args.apk_timeout, log)
             channels.extend(extra)
+            channels.extend(apk_hardcoded_channels(apk_path, artifacts, log))
             recovered_urls.extend(u for u in urls if u not in recovered_urls)
             recovered_urls.extend(u for u in scan_apk_strings(apk_path, log) if u not in recovered_urls)
             apk_report.append({

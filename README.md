@@ -105,24 +105,26 @@ settings if you prefer offline copies.
    User-Agent, retries + exponential backoff, timeouts, a hard byte cap and
    conditional `If-None-Match` requests. Discovers APK and playlist links,
    downloads APKs **only** to `artifacts/` (never committed; gitignored), and
-   SHA-256 logs everything into `artifacts/source_meta.json`. It now fetches
-   **every playlist the app actually uses**: the curated WalaTV endpoints, the
-   two GitHub fallback lists embedded in the DEX (`shakil951/PlaylistCheck`
-   `combined_playlist.m3u` and `srhady/toffee-bd` `toffee_playlist.m3u`), and
-   the app's `DEFAULT_SOURCES` (iptv-org `bd`, `in`, `sports`). Host prefixes
-   keep same-named files from different hosts from overwriting each other.
+   SHA-256 logs everything into `artifacts/source_meta.json`. For WalaTV 1.43+
+   it extracts the current list-session HMAC key from the freshly downloaded
+   APK DEX (`PlaylistRepository.appListKey`), mints a signed token via
+   `/api/list-session?d=<uuid>&v=100`, and downloads the full live
+   `channels.m3u?t=<token>` (currently 606 channels) into `artifacts/remote/`.
+   It also fetches every fallback playlist the app uses: the curated WalaTV
+   endpoints, the two GitHub fallback lists embedded in the DEX
+   (`shakil951/PlaylistCheck` `combined_playlist.m3u` and `srhady/toffee-bd`
+   `toffee_playlist.m3u`), and the app's `DEFAULT_SOURCES` (iptv-org `bd`, `in`,
+   `sports`). Host prefixes keep same-named files from different hosts from
+   overwriting each other.
 2. **`scripts/extract_channels.py`** — parses committed seed sources in
-   `sources/`, downloaded M3U/TXT files, and any channel list embedded in the
-   APK (safe zip parsing, optional `apktool`/`jadx` when installed in CI).
-   Understands `tvg-logo`, `tvg-id`, `group-title`, `x-cat`, `x-web`,
-   `x-backup*` (1–5), `x-link-labels`, `x-referer`, `x-origin` and
-   `#EXTVLCOPT` headers. In addition to the embedded
-   `assets/channels.m3u`, `sources/wala_app_extra.m3u` reproduces the 16
-   channels/servers that are **hardcoded in the app's DEX**
-   (`PlaylistRepository.EXTRA_BD`). Those are the "X"/extra links — for
-   example Somoy TV's `tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8`
-   and `103.135.253.32:8080/SOMOY-TV/index.m3u8` — which never appear in the
-   M3U and were the reason only 3 servers showed up in Seeme.
+   `sources/`, downloaded M3U/TXT files, and the APK itself. Besides zip/asset
+   parsing, `scripts/wala_hardcoded.py` traces `ToffeeLinks.<clinit>` from each
+   fresh APK DEX to discover the hardcoded `NewSpec` channels (12 entries,
+   10 not in the curated list), `SlugTarget` backup-link injections (62), and
+   combined-playlist aliases, then merges those links onto the matching
+   channels and adds the new ones automatically every run. The legacy
+   `sources/wala_app_extra.m3u` still reproduces the 16 hardcoded `EXTRA_BD`
+   extras from older APKs (`PlaylistRepository.EXTRA_BD`).
 3. **`scripts/probe_streams.py`** — checks every unique stream URL with a tiny
    ranged GET (parallel, short timeout) and writes `artifacts/stream_health.json`.
    This replaces the app's "auto-fastest" behaviour for plain M3U clients:

@@ -35,6 +35,7 @@ from common import (  # noqa: E402
     sha256_file,
     utc_now_iso,
 )
+from wala_hardcoded import extract_app_list_key  # noqa: E402
 
 SITE = "https://walatv.top/"
 # Well-known endpoints observed in the app (see sources/WALA_TV_ANALYSIS.md).
@@ -76,13 +77,15 @@ WALATV_CURATED_HOSTS = [
 WALATV_CURATED_NAME = "walatv_curated__channels.m3u"
 
 
-def fetch_walatv_session_token(timeout: float, retries: int, log: Any) -> str | None:
+def fetch_walatv_session_token(
+    timeout: float, retries: int, log: Any, list_key: str = WALATV_LIST_KEY
+) -> str | None:
     """Mint a short-lived list token the same way WalaTV's app does."""
     install_id = str(uuid.uuid4())
     ts = int(time.time())
     message = f"{install_id}.{WALATV_LIST_VERSION}.{ts}"
     signature = hmac.new(
-        WALATV_LIST_KEY.encode("utf-8"), message.encode("utf-8"), hashlib.sha256
+        (list_key or WALATV_LIST_KEY).encode("utf-8"), message.encode("utf-8"), hashlib.sha256
     ).hexdigest()
     url = (
         "https://walatv.top/api/list-session"
@@ -114,10 +117,10 @@ def fetch_walatv_session_token(timeout: float, retries: int, log: Any) -> str | 
 
 def fetch_walatv_curated(
     artifacts: str, remote_dir: str, timeout: float, retries: int,
-    max_bytes: int, log: Any
+    max_bytes: int, log: Any, list_key: str = WALATV_LIST_KEY
 ) -> dict[str, Any] | None:
     """Fetch the full live WalaTV curated playlist using the signed token flow."""
-    token = fetch_walatv_session_token(timeout, retries, log)
+    token = fetch_walatv_session_token(timeout, retries, log, list_key)
     if not token:
         return None
     for host in WALATV_CURATED_HOSTS:
@@ -236,17 +239,6 @@ def main() -> int:
         apk_urls.insert(0, version_apk)
         log.info("Version endpoint points to APK: %s", version_apk)
 
-    # 2b) Signed live curated playlist (WalaTV 1.43+ /api/list-session token flow).
-    curated_entry = fetch_walatv_curated(
-        artifacts, remote_dir, args.timeout, args.retries, args.max_bytes, log
-    )
-    if curated_entry:
-        meta["playlists"].append(curated_entry)
-    else:
-        meta["errors"].append(
-            "WalaTV signed curated playlist unavailable; using plain/fallback sources and seeds"
-        )
-
     # 3) Download APKs to artifacts only (never into the repo tree).
     if args.skip_apk:
         log.info("APK download skipped (--skip-apk)")
@@ -279,6 +271,32 @@ def main() -> int:
                 meta["errors"].append(msg)
             else:
                 meta["errors"].append(f"{url}: {result.error}")
+
+    # 3b) Resolve the signing key dynamically from the freshly downloaded APK DEX
+    # so future WalaTV key rotations keep working without code changes, then
+    # fetch the signed live curated playlist.
+    list_key = WALATV_LIST_KEY
+    list_key_source = "embedded-default"
+    for apk_entry in meta["apks"]:
+        apk_path = os.path.join(artifacts, apk_entry.get("path") or "")
+        if apk_entry.get("path") and os.path.isfile(apk_path):
+            extracted_key = extract_app_list_key(apk_path)
+            if extracted_key:
+                list_key = extracted_key
+                list_key_source = "apk-dex"
+                log.info("Using WalaTV list-session key extracted from %s", apk_entry["path"])
+                break
+    meta["wala_list_key_source"] = list_key_source
+
+    curated_entry = fetch_walatv_curated(
+        artifacts, remote_dir, args.timeout, args.retries, args.max_bytes, log, list_key
+    )
+    if curated_entry:
+        meta["playlists"].append(curated_entry)
+    else:
+        meta["errors"].append(
+            "WalaTV signed curated playlist unavailable; using plain/fallback sources and seeds"
+        )
 
     # 4) Download fallback playlists (M3U/TXT) into artifacts/remote.
     for url in playlist_urls[:16]:

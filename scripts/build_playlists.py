@@ -346,6 +346,17 @@ def main() -> int:
     universe = None if args.all_channels else wala_universe(args.universe_file, log)
     if universe is not None:
         universe |= extra_universe_names(args.extra_universe_file, log)
+        hardcoded_names = {
+            canonical_name(str(item.get("name") or ""))
+            for item in raw
+            if str(item.get("source") or "").startswith(
+                ("apk_hardcoded_new:", "apk_hardcoded_combined:")
+            )
+            and str(item.get("name") or "").strip()
+        }
+        if hardcoded_names:
+            log.info("Hardcoded APK universe: %d channel name(s)", len(hardcoded_names))
+            universe |= hardcoded_names
     health = load_stream_health(args.stream_health, log)
     channels = merge_channels(raw, log, universe, health)
 

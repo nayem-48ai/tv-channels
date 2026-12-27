@@ -110,6 +110,8 @@ jobs:
           if count != manifest.get("channel_count"):
               sys.exit("FATAL: channel count mismatch between channels.json and manifest.json")
           print(f"Verified {count} channels; etag={manifest.get('etag_hash','')[:16]}")
+          backup_count = sum(max(0, len(c.get("streams", [])) - 1) for c in channels.get("channels", []))
+          print(f"Categories: {len(channels.get('categories', []))}; backup stream links: {backup_count}")
           by_count = sorted(channels["channels"], key=lambda c: len(c["streams"]), reverse=True)
           for ch in by_count[:5]:
               print(f"  {ch['name']}: {len(ch['streams'])} server(s)")
