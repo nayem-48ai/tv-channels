@@ -78,10 +78,17 @@ jobs:
       - name: 4/6 Build playlists (guarded)
         id: build
         run: |
+          UNIVERSE_FILE="sources/walatv_channels.m3u"
+          if [ -s artifacts/remote/walatv_curated__channels.m3u ] && \
+             grep -q '#EXTINF' artifacts/remote/walatv_curated__channels.m3u; then
+            UNIVERSE_FILE="artifacts/remote/walatv_curated__channels.m3u"
+          fi
+          echo "Using universe file: $UNIVERSE_FILE"
           python scripts/build_playlists.py \
             --input artifacts/extracted_channels.json \
             --dist dist \
-            --universe-file sources/walatv_channels.m3u \
+            --universe-file "$UNIVERSE_FILE" \
+            --extra-universe-file sources/toffee_new_channels.list \
             --stream-health artifacts/stream_health.json
 
       - name: Verify last-known-good artifacts

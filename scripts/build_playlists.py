@@ -45,6 +45,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--github-output", default=os.environ.get("GITHUB_OUTPUT", ""))
     parser.add_argument("--universe-file", default="sources/walatv_channels.m3u",
                         help="committed WalaTV list defining which channels to publish")
+    parser.add_argument("--extra-universe-file", action="append", default=[],
+                        help="text file(s) of extra channel names to include in the universe (one per line)")
     parser.add_argument("--stream-health", default="",
                         help="JSON from probe_streams.py; healthy links are listed first")
     parser.add_argument("--all-channels", action="store_true",
@@ -111,6 +113,28 @@ def wala_universe(path: str, log: Any) -> set[str]:
         return set()
     names = {canonical_name(ch["name"]) for ch in parse_m3u(text, source="universe")}
     log.info("WalaTV universe: %d channel name(s) from %s", len(names), path)
+    return names
+
+
+def extra_universe_names(paths: list[str], log: Any) -> set[str]:
+    """Load extra channel names (e.g. WalaTV ToffeeLinks-only channels) into the universe."""
+    names: set[str] = set()
+    for path in paths or []:
+        if not path or not os.path.isfile(path):
+            if path:
+                log.warning("Extra universe file not found: %s", path)
+            continue
+        try:
+            with open(path, "r", encoding="utf-8", errors="replace") as fh:
+                for line in fh:
+                    clean = line.strip()
+                    if not clean or clean.startswith("#"):
+                        continue
+                    names.add(canonical_name(clean))
+        except OSError as exc:
+            log.warning("Cannot read extra universe file %s: %s", path, exc)
+    if names:
+        log.info("Extra universe: %d channel name(s) from %s", len(names), paths)
     return names
 
 
@@ -320,6 +344,8 @@ def main() -> int:
 
     raw = extracted.get("channels") or []
     universe = None if args.all_channels else wala_universe(args.universe_file, log)
+    if universe is not None:
+        universe |= extra_universe_names(args.extra_universe_file, log)
     health = load_stream_health(args.stream_health, log)
     channels = merge_channels(raw, log, universe, health)
 

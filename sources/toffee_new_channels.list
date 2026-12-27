@@ -1,0 +1,13 @@
+# Extra channels WalaTV 1.43+ injects via ToffeeLinks NEW_MAP (not in curated channels.m3u).
+# Names match the live ToffeeLinks/toffee_playlist.m3u entries so the pipeline keeps
+# this channel universe at 606 curated + 10 Toffee-only = 616 with all backup links.
+Zee Cafe
+Zee Anmol
+Zee Bollywood
+& Pictures HD
+Zing
+Toffee Movies
+Toffee TV
+Russia Today
+Saudi Quran
+Saudi Sunnah

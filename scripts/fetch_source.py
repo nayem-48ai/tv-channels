@@ -13,11 +13,15 @@ Design notes
 from __future__ import annotations
 
 import argparse
+import hashlib
+import hmac
 import json
 import os
 import re
 import sys
+import time
 import urllib.parse
+import uuid
 from typing import Any
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -59,6 +63,93 @@ VERSION_ENDPOINTS = [
     "https://walatv.top/update.json",
     "https://walatv.pages.dev/version.json",
 ]
+# WalaTV 1.43.0+ gates the curated channels.m3u behind a signed session token.
+# PlaylistRepository.fetchListToken() signs "<installId>.<versionCode>.<epochSec>"
+# with HmacSHA256(appListKey) before calling /api/list-session?d=<installId>&v=<versionCode>.
+WALATV_LIST_KEY = "walatv-list-key-v1-rotate-per-release"
+WALATV_LIST_VERSION = 100
+WALATV_APP_UA = "WalaTV/1.3"
+WALATV_CURATED_HOSTS = [
+    "https://walatv.pages.dev",
+    "https://walatv.top",
+]
+WALATV_CURATED_NAME = "walatv_curated__channels.m3u"
+
+
+def fetch_walatv_session_token(timeout: float, retries: int, log: Any) -> str | None:
+    """Mint a short-lived list token the same way WalaTV's app does."""
+    install_id = str(uuid.uuid4())
+    ts = int(time.time())
+    message = f"{install_id}.{WALATV_LIST_VERSION}.{ts}"
+    signature = hmac.new(
+        WALATV_LIST_KEY.encode("utf-8"), message.encode("utf-8"), hashlib.sha256
+    ).hexdigest()
+    url = (
+        "https://walatv.top/api/list-session"
+        f"?d={urllib.parse.quote(install_id)}&v={WALATV_LIST_VERSION}"
+    )
+    result = fetch_bytes(
+        url,
+        timeout=min(timeout, 12.0),
+        retries=max(1, retries),
+        user_agent=WALATV_APP_UA,
+        extra_headers={"X-Wala-Ts": str(ts), "X-Wala-Sig": signature},
+        max_bytes=1_000_000,
+        logger=log,
+    )
+    if not result.ok:
+        log.warning("WalaTV session token request failed: %s", result.error)
+        return None
+    try:
+        payload = json.loads(result.data.decode("utf-8", "replace"))
+        token = str(payload.get("token") or "").strip()
+    except (json.JSONDecodeError, AttributeError) as exc:
+        log.warning("WalaTV session token response was not JSON: %s", exc)
+        return None
+    if not token:
+        log.warning("WalaTV session token response had no token")
+        return None
+    return token
+
+
+def fetch_walatv_curated(
+    artifacts: str, remote_dir: str, timeout: float, retries: int,
+    max_bytes: int, log: Any
+) -> dict[str, Any] | None:
+    """Fetch the full live WalaTV curated playlist using the signed token flow."""
+    token = fetch_walatv_session_token(timeout, retries, log)
+    if not token:
+        return None
+    for host in WALATV_CURATED_HOSTS:
+        url = f"{host}/channels.m3u?t={token}"
+        result = fetch_bytes(
+            url,
+            timeout=min(timeout, 25.0),
+            retries=max(1, retries),
+            user_agent=WALATV_APP_UA,
+            max_bytes=max_bytes,
+            logger=log,
+        )
+        if not result.ok:
+            log.warning("WalaTV curated playlist failed at %s: %s", host, result.error)
+            continue
+        text = result.data.decode("utf-8", "replace")
+        if "#EXTINF" not in text or text.lstrip().lower().startswith("<!doctype"):
+            log.warning("WalaTV curated playlist at %s is not an M3U", host)
+            continue
+        dest = os.path.join(remote_dir, WALATV_CURATED_NAME)
+        with open(dest, "wb") as fh:
+            fh.write(result.data)
+        entry = result.as_dict()
+        entry["path"] = os.path.relpath(dest, artifacts)
+        entry["auth"] = "session-token"
+        entry["channel_lines"] = text.count("#EXTINF")
+        log.info(
+            "Saved signed WalaTV curated playlist %s (%d channels, sha256=%s)",
+            dest, entry["channel_lines"], (entry.get("sha256") or "")[:12],
+        )
+        return entry
+    return None
 
 
 def parse_args() -> argparse.Namespace:
@@ -144,6 +235,17 @@ def main() -> int:
     if version_apk and isinstance(version_apk, str) and version_apk.startswith(("http://", "https://")):
         apk_urls.insert(0, version_apk)
         log.info("Version endpoint points to APK: %s", version_apk)
+
+    # 2b) Signed live curated playlist (WalaTV 1.43+ /api/list-session token flow).
+    curated_entry = fetch_walatv_curated(
+        artifacts, remote_dir, args.timeout, args.retries, args.max_bytes, log
+    )
+    if curated_entry:
+        meta["playlists"].append(curated_entry)
+    else:
+        meta["errors"].append(
+            "WalaTV signed curated playlist unavailable; using plain/fallback sources and seeds"
+        )
 
     # 3) Download APKs to artifacts only (never into the repo tree).
     if args.skip_apk:
