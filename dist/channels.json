@@ -6,12 +6,12 @@
       "name": "Assamese"
     },
     {
-      "count": 79,
+      "count": 71,
       "id": "bangladesh",
       "name": "Bangladesh"
     },
     {
-      "count": 37,
+      "count": 36,
       "id": "bengali",
       "name": "Bengali"
     },
@@ -56,7 +56,12 @@
       "name": "Hindi Entertainment"
     },
     {
-      "count": 34,
+      "count": 1,
+      "id": "hindi-movies",
+      "name": "Hindi Movies"
+    },
+    {
+      "count": 33,
       "id": "infotainment",
       "name": "Infotainment"
     },
@@ -81,17 +86,17 @@
       "name": "Marathi"
     },
     {
-      "count": 76,
+      "count": 75,
       "id": "movies",
       "name": "Movies"
     },
     {
-      "count": 64,
+      "count": 63,
       "id": "music",
       "name": "Music"
     },
     {
-      "count": 59,
+      "count": 57,
       "id": "news",
       "name": "News"
     },
@@ -146,13 +151,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://tvsen6.aynaott.com/4XcqdofghBNGSfbf/index.m3u8"
+          "label": "Link 1",
+          "url": "https://tvsen6.aynaott.com/4XcqdofghBNG/index.m3u8"
         },
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=11cbdf1b243aa0fbbbd7077fb2caa9c8f460&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a53ec9a6f6bdc7b31e06f58ad16d19655dfa&x=.m3u8"
         },
         {
           "headers": {},
@@ -169,7 +174,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -198,6 +203,11 @@
         },
         {
           "headers": {},
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/4XcqdofghBNGSfbf/index.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 4",
           "url": "https://walatv.pages.dev/somoy.m3u8"
         }
@@ -223,23 +233,23 @@
         },
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "https://iptvlive-beta.vercel.app/jamuna-tv/index.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2ebd139a24eb0a936d350ba48ef5236b2266&x=.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Primary",
           "url": "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv_720/index.m3u8"
         },
         {
           "headers": {},
+          "label": "Auto Backup",
+          "url": "https://iptvlive-beta.vercel.app/jamuna-tv/index.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 2",
           "url": "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9b4374a32468cb27fd3914b82cf04d5b747d&x=.m3u8"
         },
         {
           "headers": {},
@@ -256,7 +266,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -285,23 +295,23 @@
       "streams": [
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/428.ts"
-        },
-        {
-          "headers": {},
           "label": "Primary",
           "url": "https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8"
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a8c4749d131765b1e82f31d28535a2f2cdea&x=.m3u8"
+          "label": "HD",
+          "url": "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8"
+          "label": "Auto Backup",
+          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/428.ts"
+        },
+        {
+          "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d0e742b1e7cdc93052a67c406237d7e19303&x=.m3u8"
         },
         {
           "headers": {},
@@ -323,7 +333,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -363,7 +373,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1f3958cce03ec371aebd0158738647fe6d02&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=dbf0d610993cb81ad466ebfadea5eb95ee38&x=.m3u8"
         },
         {
           "headers": {},
@@ -390,7 +400,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -414,23 +424,23 @@
       "streams": [
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Auto Backup",
           "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8"
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8"
         },
         {
           "headers": {},
           "label": "720p",
           "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8"
         },
         {
           "headers": {},
@@ -474,11 +484,6 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://tvsen6.aynaott.com/dsrhshRAfAv/index.m3u8"
-        },
-        {
-          "headers": {},
           "label": "HD",
           "url": "https://drk6xq0vhn.gpcdn.net/hls/news_24_hd.m3u8"
         },
@@ -511,6 +516,11 @@
           "headers": {},
           "label": "Link 4",
           "url": "https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 2",
+          "url": "https://tvsen6.aynaott.com/dsrhshRAfAv/index.m3u8"
         }
       ],
       "web_only": false
@@ -584,23 +594,28 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://iptv-proxy.ahmed-bd-org.workers.dev/dbc-news/index.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 6",
           "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://tvsen6.aynaott.com/pF66TkzxfnunGSbfh/index.m3u8"
+          "label": "Link 2",
+          "url": "https://iptv-proxy.ahmed-bd-org.workers.dev/dbc-news/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 3",
+          "url": "https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8"
         },
         {
           "headers": {},
           "label": "Link 2",
           "url": "https://api.dekhajak.xyz/dbc-news/tracks-v1a1/mono.m3u8?remote=no_check_ip"
+        },
+        {
+          "headers": {},
+          "label": "HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/dbc_news.m3u8"
         },
         {
           "headers": {},
@@ -616,6 +631,11 @@
           "headers": {},
           "label": "Link 3",
           "url": "https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/pF66TkzxfnunGSbfh/index.m3u8"
         }
       ],
       "web_only": false
@@ -634,13 +654,13 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8"
+          "label": "HD",
+          "url": "https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8"
         },
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b22c0dc6f3fc071d071a7476c0b8a60f9479&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8a4b1f9a4a76ca315f00cd7799f2a1573464&x=.m3u8"
         },
         {
           "headers": {},
@@ -662,12 +682,17 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
           "label": "HD",
           "url": "https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 2",
+          "url": "https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8"
         },
         {
           "headers": {},
@@ -712,7 +737,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=faff8a0b55fc878eebb2f2fef2371050d7ad&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e2a02e06612638bcfeed09cdf317b5b4ae8d&x=.m3u8"
         },
         {
           "headers": {},
@@ -724,7 +749,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -769,7 +794,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c4dbc0fe71c578bef75545b634211721b302&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=fa5e1008185f8f869407a4859df191724711&x=.m3u8"
         },
         {
           "headers": {},
@@ -781,7 +806,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -915,13 +940,13 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8"
+          "label": "1080p",
+          "url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "1080p",
-          "url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8"
         },
         {
           "headers": {},
@@ -943,7 +968,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": true
@@ -957,13 +982,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "720p",
-          "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8"
+          "label": "Auto Backup",
+          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/1036.ts"
         },
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/1036.ts"
+          "label": "720p",
+          "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8"
         },
         {
           "headers": {},
@@ -1007,6 +1032,11 @@
         },
         {
           "headers": {},
+          "label": "Link 6",
+          "url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream2.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 2",
           "url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
         },
@@ -1019,11 +1049,6 @@
           "headers": {},
           "label": "Primary",
           "url": "https://ekusheyserver.com/etvlivesn.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 6",
-          "url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream2.m3u8"
         },
         {
           "headers": {},
@@ -1062,13 +1087,23 @@
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://tvsen6.aynaott.com/rtv/index.m3u8"
+          "label": "Link 2",
+          "url": "https://tvsen5.aynaott.com/ba47dHpDk3Ses/index.m3u8"
         },
         {
           "headers": {},
           "label": "Link 2",
           "url": "https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD",
+          "url": "https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Auto Backup",
+          "url": "http://103.89.248.130:8082/RTV/index.m3u8"
         },
         {
           "headers": {},
@@ -1082,13 +1117,8 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Auto Backup",
-          "url": "http://103.89.248.130:8082/RTV/index.m3u8"
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/rtv/index.m3u8"
         }
       ],
       "web_only": false
@@ -1142,13 +1172,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8"
+          "label": "HD",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8"
+          "label": "Link 3",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
@@ -1157,8 +1187,8 @@
         },
         {
           "headers": {},
-          "label": "720p",
-          "url": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8"
+          "label": "Link 4",
+          "url": "https://tvsen5.aynaott.com/xftyxmxymGTSB/index.m3u8"
         },
         {
           "headers": {},
@@ -1169,6 +1199,11 @@
           "headers": {},
           "label": "Link 4",
           "url": "https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "720p",
+          "url": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8"
         }
       ],
       "web_only": false
@@ -1227,18 +1262,8 @@
         },
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/434.ts"
-        },
-        {
-          "headers": {},
-          "label": "Link 5",
-          "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "720p",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8"
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8"
         },
         {
           "headers": {},
@@ -1252,13 +1277,23 @@
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9_720/index.m3u8"
+          "label": "720p",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8"
         },
         {
           "headers": {},
           "label": "Link 3",
           "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=CHANNEL.9.HD&sm=.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Auto Backup",
+          "url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/434.ts"
+        },
+        {
+          "headers": {},
+          "label": "Link 5",
+          "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8"
         }
       ],
       "web_only": true
@@ -1277,6 +1312,11 @@
         },
         {
           "headers": {},
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/nagorik_tv_hd_720/index.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 4",
           "url": "https://tv.amaderftp.com/live/nagorik-tv/index.m3u8?public=1"
         },
@@ -1289,11 +1329,6 @@
           "headers": {},
           "label": "Link 3",
           "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=NAGORIK.TV.HD&sm=.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Primary",
-          "url": "https://server420.ziboplay.info/nagorik_r/index.m3u8"
         },
         {
           "headers": {},
@@ -1348,7 +1383,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=849c91365dab434ef6b99a3a8fbb1cdd5fd6&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=281dbedf83aab5d22f9b31767e2529a79544&x=.m3u8"
         },
         {
           "headers": {},
@@ -1383,12 +1418,7 @@
         {
           "headers": {},
           "label": "Link 2",
-          "url": "https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8"
+          "url": "https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8"
         },
         {
           "headers": {},
@@ -1398,7 +1428,12 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b6b17651f6146948cd4bbe248ecb866e8da4&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b147d664f2d0ec66e56c931f4bf1fed99cc2&x=.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8"
         },
         {
           "headers": {},
@@ -1420,7 +1455,12 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
+        },
+        {
+          "headers": {},
+          "label": "Link 2",
+          "url": "https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8"
         },
         {
           "headers": {},
@@ -1621,13 +1661,13 @@
         },
         {
           "headers": {},
-          "label": "Link 4",
-          "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8"
+          "label": "HD",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshebideshe.stream/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshebideshe.stream/playlist.m3u8"
+          "label": "Link 4",
+          "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8"
         }
       ],
       "web_only": true
@@ -1652,12 +1692,12 @@
         {
           "headers": {},
           "label": "HD",
-          "url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
+          "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
         },
         {
           "headers": {},
           "label": "HD",
-          "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
+          "url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
         }
       ],
       "web_only": false
@@ -1676,13 +1716,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8"
+          "label": "Link 6",
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 6",
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8"
+          "label": "Link 3",
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8"
         },
         {
           "headers": {},
@@ -1694,7 +1734,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -1718,13 +1758,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8"
+          "label": "Auto Backup",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8"
+          "label": "Link 2",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8"
         },
         {
           "headers": {},
@@ -1788,13 +1828,13 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b7b580822b3db07c6432587dc85972f43fae&x=.m3u8"
+          "label": "HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8"
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=98c316cff45bdea7c6b21baf21e91ad27a4d&x=.m3u8"
         },
         {
           "headers": {},
@@ -1806,7 +1846,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -1880,13 +1920,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "http://158.69.24.53:8080/probashi_tv/index.m3u8"
+          "label": "HD",
+          "url": "http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8"
+          "label": "Link 1",
+          "url": "http://158.69.24.53:8080/probashi_tv/index.m3u8"
         }
       ],
       "web_only": false
@@ -1931,12 +1971,12 @@
         {
           "headers": {},
           "label": "720p",
-          "url": "https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8"
+          "url": "https://tvsen6.aynaott.com/tnuxfnunffynyuGSTB/index.m3u8"
         },
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=55739ae2eaeefec99125571f96b8a947797b&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f373e81e11d196926ab3bb55bf2409e55be9&x=.m3u8"
         },
         {
           "headers": {},
@@ -1958,7 +1998,12 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
+        },
+        {
+          "headers": {},
+          "label": "720p",
+          "url": "https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8"
         },
         {
           "headers": {},
@@ -2005,7 +2050,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": true
@@ -2030,7 +2075,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=fe182cedff1b4e4863df20a775ff7acfefdc&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c5162a457301ff5ea5c0c68ff0c352a509ed&x=.m3u8"
         },
         {
           "headers": {},
@@ -2052,7 +2097,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -2071,13 +2116,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8"
+          "label": "1080p",
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/index.m3u8"
         },
         {
           "headers": {},
-          "label": "1080p",
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/index.m3u8"
+          "label": "Link 3",
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8"
         },
         {
           "headers": {},
@@ -2104,7 +2149,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": true
@@ -2118,13 +2163,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "720p",
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
+          "label": "720p",
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
         },
         {
           "headers": {},
@@ -2154,7 +2199,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=34e373f371951207594bf03d60cf18ea40b6&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=95898c147299915f8c003b81fd3516d7068a&x=.m3u8"
         },
         {
           "headers": {},
@@ -2171,7 +2216,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -2195,13 +2240,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
+          "label": "Link 1",
+          "url": "https://srktv.net/srktvhls/cdnlive_srktv.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://srktv.net/srktvhls/cdnlive_srktv.m3u8"
+          "label": "Auto Backup",
+          "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
         }
       ],
       "web_only": false
@@ -2261,12 +2306,12 @@
         {
           "headers": {},
           "label": "HD",
-          "url": "https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8"
+          "url": "https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
           "label": "HD",
-          "url": "https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8"
+          "url": "https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8"
         }
       ],
       "web_only": false
@@ -2340,13 +2385,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://ireentv.pages.dev/G-Serise.m3u8"
+          "label": "Link 3",
+          "url": "https://ireentv.pages.dev/G_Series_Drama.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://ireentv.pages.dev/G_Series_Drama.m3u8"
+          "label": "Link 2",
+          "url": "https://ireentv.pages.dev/G-Serise.m3u8"
         },
         {
           "headers": {},
@@ -2426,7 +2471,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=737bade178469999c41e859b820834b5a054&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a1489b2e760ea820d1d22e5c01ae4878103a&x=.m3u8"
         },
         {
           "headers": {},
@@ -2438,7 +2483,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -2510,26 +2555,6 @@
     },
     {
       "category": "bd",
-      "group": "Music",
-      "id": "music-bangla-e383ee99",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/mb-150x150.jpg?x89217",
-      "name": "Music Bangla",
-      "streams": [
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/tracks-v1a1/mono.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
       "group": "Kids",
       "id": "rongeen-tv-c18e408b",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxW1Tk5YcPMJtI5hh47SGGuJnQWY9YwkYZS9vOt_dJtQ5lRsS1vXarCGc6ixKgdEBAp2Y-K8xJyVSdiv3D62oWv_E5An9kHP_wSawaYiflPVttCjb8BW8ayfJV0JfR-TzcMD75P5hsyNzYGmHe6BK2KvXABCLMtYBANLhYQ8RUyZVXTNQHqggCb42qYg/s1080/1000023429.png",
@@ -2537,8 +2562,8 @@
       "streams": [
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8"
+          "label": "HD",
+          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
@@ -2547,8 +2572,8 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
+          "label": "Primary",
+          "url": "https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8"
         }
       ],
       "web_only": false
@@ -2688,13 +2713,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8"
+          "label": "Link 1",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/tracks-v1a1/mono.m3u8"
+          "label": "HD",
+          "url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8"
         }
       ],
       "web_only": false
@@ -2715,26 +2740,6 @@
           "headers": {},
           "label": "Link 1",
           "url": "https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
-      "id": "channel-16-29621c22",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel16-150x150.jpeg",
-      "name": "Channel 16",
-      "streams": [
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8"
         }
       ],
       "web_only": false
@@ -2786,12 +2791,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
-        },
-        {
-          "headers": {},
-          "label": "Primary",
-          "url": "https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -2822,11 +2822,6 @@
           "headers": {},
           "label": "Link 4",
           "url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Primary",
-          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8"
         }
       ],
       "web_only": false
@@ -2850,33 +2845,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 1",
           "url": "https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/tracks-v1a1/mono.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
-      "id": "tv-one-uk-98df6166",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/TVONE-LOGO-Colour-150x150.png",
-      "name": "TV One UK",
-      "streams": [
-        {
-          "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/playlist.m3u8"
+          "label": "Link 3",
+          "url": "https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8"
         }
       ],
       "web_only": false
@@ -2949,31 +2924,6 @@
     {
       "category": "bd",
       "group": "Bangladesh",
-      "id": "atn-bangla-uk-6d2d7580",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla-uk.png",
-      "name": "ATN Bangla UK",
-      "streams": [
-        {
-          "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Primary",
-          "url": "https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
       "id": "jonmobhumi-tv-63a6e49b",
       "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jonmobhumi-tv.png",
       "name": "Jonmobhumi TV",
@@ -3036,22 +2986,12 @@
         {
           "headers": {},
           "label": "HD",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
-      "id": "desh-bangla-tv-bf5d4cd3",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2025/11/Deshbangla-TV-final--150x150.jpeg?x89217",
-      "name": "Desh Bangla TV",
-      "streams": [
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8?wtv=1"
+        },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8"
+          "label": "HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8"
         }
       ],
       "web_only": false
@@ -3067,6 +3007,11 @@
           "headers": {},
           "label": "HD",
           "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/playlist.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD",
+          "url": "https://ranacable.duckdns.org/RanaCableTV/index.m3u8"
         }
       ],
       "web_only": false
@@ -3082,26 +3027,6 @@
           "headers": {},
           "label": "Primary",
           "url": "http://tv.cloudcdn.me:80/live.ts?channelId=90230&uid=5005&deviceMac=00:1A:79:8C:0C:E9"
-        },
-        {
-          "headers": {},
-          "label": "Primary",
-          "url": "https://app.ncare.live/live-orgin/iontvuk.stream/playlist.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
-      "id": "channel-z-44759ce8",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2026/09/chzbd-150x150.jpeg?x89217",
-      "name": "Channel Z",
-      "streams": [
-        {
-          "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channelzbd.stream/playlist.m3u8"
         }
       ],
       "web_only": false
@@ -3120,28 +3045,13 @@
         },
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "https://iptv.porosh.com.bd/tmp_hls/86b122d4358357d834a87ce618a55de0/index.m3u8"
+          "label": "HD",
+          "url": "https://dish.porosh.com.bd/hls/jtvnews.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://dish.porosh.com.bd/hls/jtvnews.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
-      "id": "nan-tv-7e2246de",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02-150x150.png?x89217",
-      "name": "NAN TV",
-      "streams": [
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/playlist.m3u8"
+          "label": "Auto Backup",
+          "url": "https://iptv.porosh.com.bd/tmp_hls/86b122d4358357d834a87ce618a55de0/index.m3u8"
         }
       ],
       "web_only": false
@@ -3162,36 +3072,6 @@
           "headers": {},
           "label": "576p",
           "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
-      "id": "shikor-tv-canada-583c40b1",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2025/09/shikortv1-150x150.jpg?x89217",
-      "name": "Shikor TV Canada",
-      "streams": [
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/playlist.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "Bangladesh",
-      "id": "varendra-tv-d6038c0b",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/varendro-tv-150x150.jpg?x89217",
-      "name": "Varendra TV",
-      "streams": [
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/varendratv.stream/playlist.m3u8"
         }
       ],
       "web_only": false
@@ -3256,7 +3136,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=23138d10e5a63c6b5ce3f07fea9266af9165&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b85e12a2f241273022db695d0ff9872cb6b3&x=.m3u8"
         },
         {
           "headers": {},
@@ -3295,20 +3175,20 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6"
+          "label": "HD",
+          "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=373200&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=373200&extension=m3u8&x=.m3u8"
+          "label": "Link 2",
+          "url": "http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -3353,11 +3233,18 @@
         },
         {
           "headers": {
+            "Referer": "https://xo.livexoapp.workers.dev/"
+          },
+          "label": "Link 4",
+          "url": "https://walatv.pages.dev/sony-ten-2.m3u8"
+        },
+        {
+          "headers": {
             "Referer": "https://xo.livexoapp.workers.dev/",
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_2_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {
@@ -3372,13 +3259,6 @@
           },
           "label": "HD Backup",
           "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9eebe01eebb640fc49a8f7e4b5dc3ce39cfa&x=.m3u8"
-        },
-        {
-          "headers": {
-            "Referer": "https://xo.livexoapp.workers.dev/"
-          },
-          "label": "Link 4",
-          "url": "https://walatv.pages.dev/sony-ten-2.m3u8"
         }
       ],
       "web_only": false
@@ -3447,7 +3327,7 @@
             "Referer": "https://xo.livexoapp.workers.dev/"
           },
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6d6cccd5a00f8fe0b690d2fb2b286dd6e530&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=00fe8698f99a0c80318be13a3af31ce66420&x=.m3u8"
         },
         {
           "headers": {
@@ -3521,7 +3401,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {
@@ -3562,7 +3442,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -3636,13 +3516,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://raw.githubusercontent.com/ireenfeni7-maker/HD-TV/refs/heads/main/STAR_SPORTS_2_HD.m3u8"
+          "label": "Link 5",
+          "url": "https://ireentv.pages.dev/Star_Sports_2_Server_1.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "https://ireentv.pages.dev/Star_Sports_2_Server_1.m3u8"
+          "label": "Backup HD",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373204.m3u8"
         },
         {
           "headers": {},
@@ -3651,8 +3531,8 @@
         },
         {
           "headers": {},
-          "label": "Backup HD",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373204.m3u8"
+          "label": "Link 3",
+          "url": "https://raw.githubusercontent.com/ireenfeni7-maker/HD-TV/refs/heads/main/STAR_SPORTS_2_HD.m3u8"
         },
         {
           "headers": {},
@@ -3681,13 +3561,13 @@
         },
         {
           "headers": {},
-          "label": "SD",
-          "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=373203&extension=m3u8&x=.m3u8"
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=df2da1f902651908d623e51ef3c2f0efe944&x=.m3u8"
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4744ee404ebf491f786fa061a402ae175a98&x=.m3u8"
+          "label": "SD",
+          "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=373203&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
@@ -3751,13 +3631,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "https://ireentv.pages.dev/Star_Sports_Select_2_Server_2.m3u8"
+          "label": "Link 2",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8"
+          "label": "Link 5",
+          "url": "https://ireentv.pages.dev/Star_Sports_Select_2_Server_2.m3u8"
         },
         {
           "headers": {},
@@ -3931,13 +3811,13 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0477db9aba4f4f7d7b79d3aceac6e2a66114&x=.m3u8"
+          "label": "HD",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=911324&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=911324&extension=m3u8&x=.m3u8"
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ffbbfbee7f5884a8a17df7a12b974529ff74&x=.m3u8"
         },
         {
           "headers": {},
@@ -3961,13 +3841,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373119.m3u8"
+          "label": "Link 5",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/911327.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/911327.m3u8"
+          "label": "Link 3",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373119.m3u8"
         },
         {
           "headers": {},
@@ -4016,13 +3896,13 @@
         },
         {
           "headers": {},
-          "label": "720p",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8"
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=48847a8ad03b1adf922e29dbfa246c0daa80&x=.m3u8"
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3fbef2d93e962f6e64b5bf963e2bcce2a49c&x=.m3u8"
+          "label": "720p",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8"
         },
         {
           "headers": {},
@@ -4301,13 +4181,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
+          "label": "Link 2",
+          "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8"
+          "label": "HD",
+          "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
         }
       ],
       "web_only": true
@@ -4422,7 +4302,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f8e4bad5f224be818b722fc3b6b0c87808d4&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d480c97cc5b2c14c938f4b4c5a84c1709067&x=.m3u8"
         },
         {
           "headers": {},
@@ -4471,13 +4351,13 @@
         },
         {
           "headers": {},
-          "label": "480p",
-          "url": "https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8"
+          "label": "Link 2",
+          "url": "https://tvsen6.aynaott.com/golfchannelxdfthsryh/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://tvsen6.aynaott.com/golfchannelxdfthsryh/index.m3u8"
+          "label": "480p",
+          "url": "https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8"
         }
       ],
       "web_only": false
@@ -4561,13 +4441,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8"
+          "label": "Link 3",
+          "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8"
         },
         {
           "headers": {},
@@ -4577,7 +4457,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a6fa5f56e30d6f3105e3a2adfcead4fd115e&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=89b48dd719f97a7e745d5d70968ea60d9573&x=.m3u8"
         },
         {
           "headers": {},
@@ -4741,13 +4621,13 @@
         },
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8"
+          "label": "Link 6",
+          "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/31853/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
         },
         {
           "headers": {},
-          "label": "Link 6",
-          "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/31853/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
+          "label": "Link 5",
+          "url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8"
         },
         {
           "headers": {},
@@ -4786,18 +4666,18 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 6",
-          "url": "https://ireentv.pages.dev/SKY_SPORTS_CRICKET_HD_Server_1.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 5",
           "url": "https://ireentv.pages.dev/Sky_Sports_Cricket_HD_Backup_2.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 4",
-          "url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
+          "label": "Link 6",
+          "url": "https://ireentv.pages.dev/SKY_SPORTS_CRICKET_HD_Server_1.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 2",
+          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53978"
         },
         {
           "headers": {},
@@ -4806,13 +4686,13 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=394545&extension=m3u8&x=.m3u8"
+          "label": "Link 4",
+          "url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53978"
+          "label": "HD",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=394545&extension=m3u8&x=.m3u8"
         }
       ],
       "web_only": true
@@ -4846,6 +4726,11 @@
       "streams": [
         {
           "headers": {},
+          "label": "Link 4",
+          "url": "https://ireentv.pages.dev/SKY_SPORTS_PREMIER_LEAGUE_Backup_2.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 3",
           "url": "https://ireentv.pages.dev/SKY_SPORTS_PREMIER_LEAGUE_HD_Server_3.m3u8"
         },
@@ -4853,11 +4738,6 @@
           "headers": {},
           "label": "Link 2",
           "url": "https://ireentv.pages.dev/SKY_SPORTS_PREMIER_LEAGUE_HD_Server_5.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 4",
-          "url": "https://ireentv.pages.dev/SKY_SPORTS_PREMIER_LEAGUE_Backup_2.m3u8"
         },
         {
           "headers": {},
@@ -4996,23 +4876,23 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://tinyurl.com/4tfv9tup/222/index.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 4",
           "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
+          "label": "Link 5",
+          "url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
         },
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
+          "label": "HD",
+          "url": "https://tinyurl.com/4tfv9tup/222/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 3",
+          "url": "http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
         }
       ],
       "web_only": false
@@ -5031,23 +4911,23 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://tinyurl.com/4tfv9tup/211/index.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 4",
-          "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
-        },
-        {
-          "headers": {},
           "label": "Link 5",
           "url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
         },
         {
           "headers": {},
+          "label": "HD",
+          "url": "https://tinyurl.com/4tfv9tup/211/index.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 3",
           "url": "http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
+        },
+        {
+          "headers": {},
+          "label": "Link 4",
+          "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
         }
       ],
       "web_only": false
@@ -5071,13 +4951,13 @@
         },
         {
           "headers": {},
-          "label": "Link 6",
-          "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
+          "label": "1080p",
+          "url": "http://176.100.46.245:90/matchfootball3/index.m3u8"
         },
         {
           "headers": {},
-          "label": "1080p",
-          "url": "http://176.100.46.245:90/matchfootball3/index.m3u8"
+          "label": "576p",
+          "url": "http://185.57.68.33/110/index.m3u8"
         },
         {
           "headers": {},
@@ -5086,8 +4966,8 @@
         },
         {
           "headers": {},
-          "label": "576p",
-          "url": "http://185.57.68.33/110/index.m3u8"
+          "label": "Link 6",
+          "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
         }
       ],
       "web_only": false
@@ -5261,13 +5141,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/4748.ts"
+          "label": "Link 2",
+          "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8"
+          "label": "Link 3",
+          "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/4748.ts"
         }
       ],
       "web_only": false
@@ -5382,7 +5262,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5fd0f6f89ab460cc752230fc8c5ceba67205&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7c728ef1318c7f2639a87896f30fc5f8e5ed&x=.m3u8"
         },
         {
           "headers": {},
@@ -5439,7 +5319,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/euro_sports_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -5494,7 +5374,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e78802faff633e003fb6b6efc6f31c33ecda&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9007b05d6c2e989565f55d83b95bd55b5e97&x=.m3u8"
         },
         {
           "headers": {},
@@ -5523,8 +5403,8 @@
       "streams": [
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
+          "label": "Link 6",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/908680.m3u8"
         },
         {
           "headers": {},
@@ -5533,13 +5413,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8"
+          "label": "Primary",
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 6",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/908680.m3u8"
+          "label": "Link 3",
+          "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8"
         },
         {
           "headers": {},
@@ -5548,13 +5428,13 @@
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8"
+          "label": "Link 1",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=908681&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=908681&extension=m3u8&x=.m3u8"
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8"
         },
         {
           "headers": {},
@@ -5566,7 +5446,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": true
@@ -5589,8 +5469,15 @@
           "headers": {
             "Referer": "https://xo.livexoapp.workers.dev/"
           },
+          "label": "HD",
+          "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=908674&extension=m3u8&x=.m3u8"
+        },
+        {
+          "headers": {
+            "Referer": "https://xo.livexoapp.workers.dev/"
+          },
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2110e7081d574a0089548c5e571dc203138d&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=270721125ae40cb1df0d16b2a71618228587&x=.m3u8"
         },
         {
           "headers": {
@@ -5603,15 +5490,8 @@
           "headers": {
             "Referer": "https://xo.livexoapp.workers.dev/"
           },
-          "label": "HD",
-          "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=908674&extension=m3u8&x=.m3u8"
-        },
-        {
-          "headers": {
-            "Referer": "https://xo.livexoapp.workers.dev/"
-          },
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9319ec3d1e5498ae95711e422db0910f8cc2&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ea880d5f2c584407233ef1ebb21d57c2a038&x=.m3u8"
         },
         {
           "headers": {
@@ -5626,7 +5506,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyaath/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyaath/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {
@@ -5676,11 +5556,6 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
-        },
-        {
-          "headers": {},
           "label": "SD",
           "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/908654.m3u8"
         },
@@ -5691,13 +5566,18 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=21235676a5add5168b2099eca851abc84706&x=.m3u8"
+          "label": "Link 5",
+          "url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
         },
         {
           "headers": {},
           "label": "1080p",
           "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=908665&extension=m3u8&x=.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=337d64286e9d50726d36d7a81aef333df6dd&x=.m3u8"
         },
         {
           "headers": {},
@@ -5766,6 +5646,11 @@
       "streams": [
         {
           "headers": {},
+          "label": "Link 3",
+          "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-664562/ananda/master.m3u8?hdnts=st%3D1794279301~exp%3D1794300901~acl%3D%21%2A%2Fvglive-sk-664562%2Fananda%2F%2A%21%2Fpayload%2Fyupptvott_5_-1_7c03c72952b44aa4_US_20.29.63.97_yuppfast_2_channel_226_-1%2F%2A~data%3Dyupptvott_5_-1_7c03c72952b44aa4_US_20.29.63.97_yuppfast_2_channel_226_-1~hmac%3Dcb9e8be7a747022d0259e3153b3e455f245bec71fda966fa17d8e6ca0e2ac8cf"
+        },
+        {
+          "headers": {},
           "label": "HD",
           "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master_1280.m3u8"
         },
@@ -5773,11 +5658,6 @@
           "headers": {},
           "label": "Link 1",
           "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 3",
-          "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-664562/ananda/master.m3u8?hdnts=st%3D1794279301~exp%3D1794300901~acl%3D%21%2A%2Fvglive-sk-664562%2Fananda%2F%2A%21%2Fpayload%2Fyupptvott_5_-1_7c03c72952b44aa4_US_20.29.63.97_yuppfast_2_channel_226_-1%2F%2A~data%3Dyupptvott_5_-1_7c03c72952b44aa4_US_20.29.63.97_yuppfast_2_channel_226_-1~hmac%3Dcb9e8be7a747022d0259e3153b3e455f245bec71fda966fa17d8e6ca0e2ac8cf"
         },
         {
           "headers": {},
@@ -5801,13 +5681,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://d2dsoyvkr33m05.cloudfront.net/index_5.m3u8"
+          "label": "Primary",
+          "url": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8"
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8"
+          "label": "HD",
+          "url": "https://d2dsoyvkr33m05.cloudfront.net/index_5.m3u8"
         },
         {
           "headers": {},
@@ -5836,13 +5716,13 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8"
+          "label": "Link 1",
+          "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+          "label": "HD",
+          "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8"
         },
         {
           "headers": {},
@@ -5907,12 +5787,12 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=336267b4fb23723cf2fbe6d66150aed3b766&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8ea402a5775ab2b97bf26048cc49dbb1f635&x=.m3u8"
         },
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8ea402a5775ab2b97bf26048cc49dbb1f635&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d354997b75b3320334d4617738aedcf514ad&x=.m3u8"
         }
       ],
       "web_only": true
@@ -5946,13 +5826,13 @@
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=908672&extension=m3u8&x=.m3u8"
+          "label": "Link 4",
+          "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SANGEET.BANGLA&sm=.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 4",
-          "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=SANGEET.BANGLA&sm=.m3u8"
+          "label": "Link 1",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=908672&extension=m3u8&x=.m3u8"
         }
       ],
       "web_only": true
@@ -5991,11 +5871,6 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4caa3d3a90da64ac4ebcafecd4a9b6f5f8e8&x=.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 3",
           "url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8"
         },
@@ -6003,6 +5878,11 @@
           "headers": {},
           "label": "Link 1",
           "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=edd4a3ec3ab802451473d973fd2383ef06a7&x=.m3u8"
         },
         {
           "headers": {},
@@ -6051,23 +5931,23 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://stream.ottlive.co.in/rplusgold/index.m3u8"
-        },
-        {
-          "headers": {},
           "label": "1080p",
           "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5552ef1c-ee8a-4743-8321-08b260d3b1f3/0.m3u8"
+          "label": "Link 1",
+          "url": "https://stream.ottlive.co.in/rplusgold/index.m3u8"
         },
         {
           "headers": {},
           "label": "Primary",
           "url": "https://cdn.pishow.tv/ott/live/1231/master.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 2",
+          "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/5552ef1c-ee8a-4743-8321-08b260d3b1f3/0.m3u8"
         },
         {
           "headers": {},
@@ -6086,13 +5966,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "1080p",
-          "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
+          "label": "Link 1",
+          "url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
+          "label": "1080p",
+          "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
         }
       ],
       "web_only": false
@@ -6156,13 +6036,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "https://ireentv.pages.dev/Amar_Bangla_Digital_Backup_1.m3u8"
+          "label": "Link 3",
+          "url": "https://ireentv.pages.dev/Amar_Bangla_Digital.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://ireentv.pages.dev/Amar_Bangla_Digital.m3u8"
+          "label": "Link 5",
+          "url": "https://ireentv.pages.dev/Amar_Bangla_Digital_Backup_1.m3u8"
         },
         {
           "headers": {},
@@ -6251,23 +6131,23 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 4",
-          "url": "https://ireentv.pages.dev/Ruposhi_Bangla_Backup_1.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 5",
-          "url": "https://ireentv.pages.dev/Ruposhi_Bangla_Backup_2.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 1",
           "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8"
         },
         {
           "headers": {},
+          "label": "Link 4",
+          "url": "https://ireentv.pages.dev/Ruposhi_Bangla_Backup_1.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 3",
           "url": "https://ireentv.pages.dev/Ruposhi_Bangla.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 5",
+          "url": "https://ireentv.pages.dev/Ruposhi_Bangla_Backup_2.m3u8"
         },
         {
           "headers": {},
@@ -6334,7 +6214,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -6409,12 +6289,12 @@
         {
           "headers": {},
           "label": "HD",
-          "url": "https://stream.ottlive.co.in/ktvbangla/index.m3u8"
+          "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8"
         },
         {
           "headers": {},
           "label": "HD",
-          "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8"
+          "url": "https://stream.ottlive.co.in/ktvbangla/index.m3u8"
         }
       ],
       "web_only": false
@@ -6480,21 +6360,11 @@
           "headers": {},
           "label": "HD",
           "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandabarta.stream/playlist.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "in",
-      "group": "Bengali",
-      "id": "express-news-47f86598",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2024/10/expressnews-150x150.png?x89217",
-      "name": "Express News",
-      "streams": [
+        },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/expressnews.stream/playlist.m3u8"
+          "label": "HD",
+          "url": "https://account19.livebox.co.in/Anandabarta2hls/live.m3u8"
         }
       ],
       "web_only": false
@@ -6519,7 +6389,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ab0c8ebab78759dc74f041581cd8822e7a98&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=67f8cd08cd69572256685ba323a9aa6f853e&x=.m3u8"
         },
         {
           "headers": {},
@@ -6571,7 +6441,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_tv_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_tv_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -6596,7 +6466,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=fdece0f875991ce665a2ebd86195c5bcb8ec&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9ef2f4b34d94bd979346f6dd84b205ed733f&x=.m3u8"
         },
         {
           "headers": {},
@@ -6660,13 +6530,18 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f2ebfdcab5d5c903c08d7d85fd349e053e73&x=.m3u8"
+          "label": "HD",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=944604&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
           "label": "HD",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=944604&extension=m3u8&x=.m3u8"
+          "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=944604&extension=m3u8&x=.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5a79d0336d305a41b861d35f97c1c66cac45&x=.m3u8"
         },
         {
           "headers": {},
@@ -6678,7 +6553,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonysab_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -6715,14 +6590,14 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_entertainment/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_entertainment/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyentertainmnt_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyentertainmnt_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -6769,7 +6644,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/and_tv_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/and_tv_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -6793,13 +6668,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8"
+          "label": "Link 3",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/943734.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/943734.m3u8"
+          "label": "Link 1",
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8"
         },
         {
           "headers": {},
@@ -6828,13 +6703,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "SD",
-          "url": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8"
+          "label": "HD",
+          "url": "https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8"
+          "label": "SD",
+          "url": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8"
         },
         {
           "headers": {},
@@ -6880,15 +6755,15 @@
           "headers": {
             "Referer": "https://techandeat.online"
           },
-          "label": "Link 2",
-          "url": "https://walatv.pages.dev/sony-pal.ts"
+          "label": "HD",
+          "url": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass"
         },
         {
           "headers": {
             "Referer": "https://techandeat.online"
           },
-          "label": "HD",
-          "url": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass"
+          "label": "Link 2",
+          "url": "https://walatv.pages.dev/sony-pal.ts"
         }
       ],
       "web_only": false
@@ -6917,13 +6792,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://cdn.pishow.tv/ott/live/230/master.m3u8"
+          "label": "720p",
+          "url": "https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "720p",
-          "url": "https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8"
+          "label": "Link 1",
+          "url": "https://cdn.pishow.tv/ott/live/230/master.m3u8"
         }
       ],
       "web_only": true
@@ -7142,13 +7017,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8"
+          "label": "Link 1",
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/TimesNowNavbharat.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/TimesNowNavbharat.m3u8"
+          "label": "Link 2",
+          "url": "https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8"
         }
       ],
       "web_only": true
@@ -7332,13 +7207,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://dwby15d04agvq.cloudfront.net/index_5.m3u8"
+          "label": "SD",
+          "url": "https://ireentv.pages.dev/ZEE_BUSINESS.m3u8"
         },
         {
           "headers": {},
-          "label": "SD",
-          "url": "https://ireentv.pages.dev/ZEE_BUSINESS.m3u8"
+          "label": "Link 1",
+          "url": "https://dwby15d04agvq.cloudfront.net/index_5.m3u8"
         },
         {
           "headers": {},
@@ -7442,8 +7317,8 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://ireentv.pages.dev/DD_Bangla_Backup_1.m3u8"
+          "label": "Link 5",
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
         },
         {
           "headers": {},
@@ -7452,8 +7327,8 @@
         },
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
+          "label": "Link 3",
+          "url": "https://ireentv.pages.dev/DD_Bangla_Backup_1.m3u8"
         },
         {
           "headers": {},
@@ -8307,13 +8182,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://ddash74r36xqp.cloudfront.net/master_2000.m3u8"
+          "label": "Link 1",
+          "url": "https://ddash74r36xqp.cloudfront.net/master.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://ddash74r36xqp.cloudfront.net/master.m3u8"
+          "label": "HD",
+          "url": "https://ddash74r36xqp.cloudfront.net/master_2000.m3u8"
         }
       ],
       "web_only": true
@@ -8542,13 +8417,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://ireentv.pages.dev/Sony_TV_HD_Server_2.m3u8"
+          "label": "Link 1",
+          "url": "http://38.96.178.205/SONYHD/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "http://38.96.178.205/SONYHD/index.m3u8"
+          "label": "Link 2",
+          "url": "https://ireentv.pages.dev/Sony_TV_HD_Server_2.m3u8"
         },
         {
           "headers": {},
@@ -8624,6 +8499,11 @@
         },
         {
           "headers": {},
+          "label": "HD",
+          "url": "http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/3336.ts"
+        },
+        {
+          "headers": {},
           "label": "Link 2",
           "url": "http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox"
         },
@@ -8631,11 +8511,6 @@
           "headers": {},
           "label": "Link 3",
           "url": "https://bdix.sm-iptv.xyz/@sm_iptv_bd/star_gold_hd/index.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/3336.ts"
         },
         {
           "headers": {},
@@ -8689,13 +8564,13 @@
         },
         {
           "headers": {},
-          "label": "Link 4",
-          "url": "https://ranapkz.site/MAXCDN/play.php?id=372926"
+          "label": "Link 3",
+          "url": "https://sm-monirul.top/ultra/live.php?id=star_gold_2&sm=.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://sm-monirul.top/ultra/live.php?id=star_gold_2&sm=.m3u8"
+          "label": "Link 4",
+          "url": "https://ranapkz.site/MAXCDN/play.php?id=372926"
         }
       ],
       "web_only": true
@@ -8732,7 +8607,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -8751,13 +8626,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SONY_MAX_HD.m3u8"
+          "label": "HD",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373074.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373074.m3u8"
+          "label": "Link 3",
+          "url": "https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/SONY_MAX_HD.m3u8"
         },
         {
           "headers": {},
@@ -8774,7 +8649,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sony_max_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -8824,14 +8699,14 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=50c464f58fe1fb9a76e3a3bfcbacaa175569&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=85c50235fbe91e7ff629de3327962c3598cd&x=.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -8885,13 +8760,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://ranapkz.site/MAXCDN/play.php?id=373328"
+          "label": "Link 2",
+          "url": "http://27.124.71.27/Movies_Now/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://27.124.71.27/Movies_Now/index.m3u8"
+          "label": "Link 3",
+          "url": "https://ranapkz.site/MAXCDN/play.php?id=373328"
         }
       ],
       "web_only": false
@@ -8945,11 +8820,6 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7394facd94b2190c78093c60f4e4ce8415a6&x=.m3u8"
-        },
-        {
-          "headers": {},
           "label": "HD",
           "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=735399&extension=m3u8&x=.m3u8"
         },
@@ -8957,6 +8827,11 @@
           "headers": {},
           "label": "1080p",
           "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=49e098e4ff9fc9def42a0076be5a7a4224bf&x=.m3u8"
         },
         {
           "headers": {},
@@ -8968,7 +8843,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cinema_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -9003,14 +8878,14 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1619256a6ed7c6f0b2bd46aa525f641cba48&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=50d1f1516638996f63f1f659cf6e7c5eac67&x=.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_action/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_action/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -9030,12 +8905,12 @@
         {
           "headers": {},
           "label": "SD",
-          "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8"
+          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8"
         },
         {
           "headers": {},
           "label": "SD",
-          "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8"
+          "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8"
         },
         {
           "headers": {},
@@ -9132,7 +9007,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_movies/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -9164,7 +9039,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonypix_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -9236,18 +9111,8 @@
       "streams": [
         {
           "headers": {},
-          "label": "SD",
-          "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8"
-        },
-        {
-          "headers": {},
           "label": "410p",
           "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "HD",
-          "url": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8"
         },
         {
           "headers": {},
@@ -9258,6 +9123,16 @@
           "headers": {},
           "label": "HD",
           "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD",
+          "url": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "SD",
+          "url": "https://cdn.pishow.tv/ott/live/1459/master.m3u8"
         },
         {
           "headers": {},
@@ -9286,6 +9161,11 @@
         },
         {
           "headers": {},
+          "label": "Link 4",
+          "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 1",
           "url": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
         },
@@ -9293,11 +9173,6 @@
           "headers": {},
           "label": "HD",
           "url": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/tracks-v1a1/mono.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 4",
-          "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
         }
       ],
       "web_only": false
@@ -9316,23 +9191,23 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://cdn.pishow.tv/ott/live/227/master.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "720p",
-          "url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Primary",
           "url": "https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8"
         },
         {
           "headers": {},
           "label": "HD",
+          "url": "https://cdn.pishow.tv/ott/live/227/master.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD",
           "url": "https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "720p",
+          "url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
         }
       ],
       "web_only": true
@@ -9381,13 +9256,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://cdn.pishow.tv/ott/live/1011/master.m3u8"
+          "label": "HD",
+          "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8"
+          "label": "Link 1",
+          "url": "https://cdn.pishow.tv/ott/live/1011/master.m3u8"
         }
       ],
       "web_only": true
@@ -9431,6 +9306,11 @@
         },
         {
           "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a7667f86dff2974746ed27faffeaf99f0876&x=.m3u8"
+        },
+        {
+          "headers": {},
           "label": "HD",
           "url": "http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=373304&extension=m3u8&x=.m3u8"
         },
@@ -9438,11 +9318,6 @@
           "headers": {},
           "label": "Link 2",
           "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/54.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=03432b2201cea2bc1e9739c6e81f2ff86d65&x=.m3u8"
         },
         {
           "headers": {},
@@ -9531,13 +9406,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://ireentv.pages.dev/Hindi_Movies_Server_1.m3u8"
+          "label": "Link 2",
+          "url": "https://ireentv.pages.dev/Hindi_Movies_Server_2.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://ireentv.pages.dev/Hindi_Movies_Server_2.m3u8"
+          "label": "HD",
+          "url": "https://ireentv.pages.dev/Hindi_Movies_Server_1.m3u8"
         },
         {
           "headers": {},
@@ -9626,13 +9501,13 @@
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8"
+          "label": "Auto Backup",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/gyczo3tdxu/out/v1/4e9f7dd1b08a404581818c3923af9a93/cenc.mpd"
         },
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/gyczo3tdxu/out/v1/4e9f7dd1b08a404581818c3923af9a93/cenc.mpd"
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8"
         }
       ],
       "web_only": false
@@ -9796,13 +9671,13 @@
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8"
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8"
+          "label": "Link 1",
+          "url": "https://streams.tangotv.in/GOLDMINESBOLLYWOOD/ORIGIN/index.m3u8"
         }
       ],
       "web_only": false
@@ -10257,7 +10132,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=55d3b110585a7f08fff7246825b277a9d064&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=de02008cdc86fd3cdc366549a22ddd3245c5&x=.m3u8"
         },
         {
           "headers": {},
@@ -10271,13 +10146,13 @@
         },
         {
           "headers": {},
-          "label": "Link 4",
-          "url": "https://ranapkz.site/MAXCDN/play.php?id=737325"
+          "label": "Link 2",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6712ae7f29c039ac9f9bcf71cd19fb8f4d62"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6712ae7f29c039ac9f9bcf71cd19fb8f4d62"
+          "label": "Link 4",
+          "url": "https://ranapkz.site/MAXCDN/play.php?id=737325"
         },
         {
           "headers": {},
@@ -10296,13 +10171,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://tv.cloudcdn.me:80/live.ts?channelId=128485&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6"
+          "label": "Link 1",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=1433164&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=1433164&extension=m3u8&x=.m3u8"
+          "label": "Link 2",
+          "url": "http://tv.cloudcdn.me:80/live.ts?channelId=128485&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6"
         },
         {
           "headers": {},
@@ -10376,13 +10251,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://fta.ektv.in/live/348/master.m3u8"
+          "label": "Link 1",
+          "url": "https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://mumt05.tangotv.in/87NeALx2OSCARMOVIESBHOJPURI/index.m3u8"
+          "label": "Link 2",
+          "url": "https://fta.ektv.in/live/348/master.m3u8"
         }
       ],
       "web_only": false
@@ -10431,13 +10306,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://ireentv.pages.dev/Animal_Planet_Server_2.m3u8"
+          "label": "1080p",
+          "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8"
         },
         {
           "headers": {},
-          "label": "1080p",
-          "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8"
+          "label": "Link 2",
+          "url": "https://ireentv.pages.dev/Animal_Planet_Server_2.m3u8"
         },
         {
           "headers": {},
@@ -10452,7 +10327,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7731b578b884eefc1d2a09c3faaa10b5c987&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=453f094e8201ccaa9d286e304d7d98510e18&x=.m3u8"
         },
         {
           "headers": {},
@@ -10464,14 +10339,14 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/animal_planet_sd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/animal_planet_sd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/animal_planet_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/animal_planet_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -10491,7 +10366,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5ea896461e8912c501ba76537508a02d09d2&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=aa761587b51edb9b874e43599743f57cb2bf&x=.m3u8"
         },
         {
           "headers": {},
@@ -10503,14 +10378,14 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/tlc_sd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/tlc_sd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/tlc_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/tlc_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -10539,20 +10414,20 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6f30ad31b3badc1455699c753ce03ffbd170&x=.m3u8"
+          "label": "HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8"
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1daf675efde456c2b1d79a669fae2a6a1636&x=.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_science/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -10582,7 +10457,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=962f4cce295f1c0710e3124d366c797371ab&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1b9e1e60178dbf43342ac7ab6b3c1d925f1c&x=.m3u8"
         },
         {
           "headers": {},
@@ -10594,7 +10469,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_turbo/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_turbo/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -10619,14 +10494,14 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0ea1e8a64acce168d82068c778eea29cf8d2&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1a1948fa9e3da2af506b51b5d763a92decaa&x=.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovary_investigation_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovary_investigation_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -10720,13 +10595,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373321.m3u8"
+          "label": "Link 1",
+          "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373321.m3u8"
         },
         {
           "headers": {},
@@ -10738,7 +10613,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -10763,6 +10638,11 @@
         {
           "headers": {},
           "label": "Auto Backup",
+          "url": "http://212.5.144.156:8080/discovery/index.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Auto Backup",
           "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98872.ts"
         },
         {
@@ -10780,19 +10660,14 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_sd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_sd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
-        },
-        {
-          "headers": {},
-          "label": "Auto Backup",
-          "url": "http://212.5.144.156:8080/discovery/index.m3u8"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -10996,8 +10871,8 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8"
+          "label": "HD",
+          "url": "https://travelxp-travelxp-1-au.samsung.wurl.tv/playlist.m3u8"
         },
         {
           "headers": {},
@@ -11006,8 +10881,8 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://travelxp-travelxp-1-au.samsung.wurl.tv/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8"
         }
       ],
       "web_only": false
@@ -11195,21 +11070,6 @@
     {
       "category": "int",
       "group": "Infotainment",
-      "id": "voa-52-documentary-69455d0e",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/52doc-150x150.png",
-      "name": "Voa 52 Documentary",
-      "streams": [
-        {
-          "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "int",
-      "group": "Infotainment",
       "id": "wild-earth-0f0a736b",
       "logo": "https://imglink.cc/cdn/eEZmseF3Tb.jpg",
       "name": "Wild Earth",
@@ -11221,13 +11081,13 @@
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8"
+          "label": "1080p",
+          "url": "https://wildearth-plex.amagi.tv/master.m3u8"
         },
         {
           "headers": {},
-          "label": "1080p",
-          "url": "https://wildearth-plex.amagi.tv/master.m3u8"
+          "label": "Link 1",
+          "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8"
         }
       ],
       "web_only": false
@@ -11319,7 +11179,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_sd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_sd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -11343,20 +11203,20 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD Asia",
-          "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8"
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8"
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8"
+          "label": "HD Asia",
+          "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "HD",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -11416,7 +11276,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0905e6e1c72a5739e7fd0a4fedd853395ca4&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=74a31892c210abdbebbe64cffd8dcf922f1c&x=.m3u8"
         },
         {
           "headers": {},
@@ -11428,7 +11288,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/pogo_sd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/pogo_sd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -11487,13 +11347,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
+          "label": "Link 2",
+          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53361"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53361"
+          "label": "Primary",
+          "url": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
         },
         {
           "headers": {},
@@ -11517,13 +11377,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53406"
+          "label": "Link 2",
+          "url": "http://190.93.224.42/DISNEY-JR/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://190.93.224.42/DISNEY-JR/index.m3u8"
+          "label": "HD",
+          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53406"
         },
         {
           "headers": {},
@@ -11542,6 +11402,11 @@
       "streams": [
         {
           "headers": {},
+          "label": "Link 2",
+          "url": "http://212.5.144.156:8080/disney/index.m3u8"
+        },
+        {
+          "headers": {},
           "label": "HD",
           "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53407"
         },
@@ -11554,11 +11419,6 @@
           "headers": {},
           "label": "Link 3",
           "url": "https://bdtop1.tvhunter.top/DISNEY/index.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 2",
-          "url": "http://212.5.144.156:8080/disney/index.m3u8"
         }
       ],
       "web_only": true
@@ -11603,7 +11463,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4c3ac74313839d6116e693c85073fe79b27f&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7989a339e1e903d79233919f48570c9b24cf&x=.m3u8"
         },
         {
           "headers": {},
@@ -11615,7 +11475,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -11639,13 +11499,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53728"
+          "label": "Link 2",
+          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53360"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53360"
+          "label": "Link 3",
+          "url": "http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53728"
         }
       ],
       "web_only": false
@@ -11665,7 +11525,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=eb2001e0792be4445660ad668cc5cd65a0fa&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=237e4f9b90a6eb7013cac9b248edbb95ebc8&x=.m3u8"
         },
         {
           "headers": {},
@@ -11677,7 +11537,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -11831,13 +11691,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8"
+          "label": "Link 4",
+          "url": "https://ireentv.pages.dev/PBS_Kids_Server_3.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 4",
-          "url": "https://ireentv.pages.dev/PBS_Kids_Server_3.m3u8"
+          "label": "HD",
+          "url": "https://ireentv.pages.dev/PBS_Kids_Server_2.m3u8"
         },
         {
           "headers": {},
@@ -11846,8 +11706,8 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://ireentv.pages.dev/PBS_Kids_Server_2.m3u8"
+          "label": "Primary",
+          "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8"
         },
         {
           "headers": {},
@@ -11936,13 +11796,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://zoomoo-samsungau.amagi.tv/playlist720p.m3u8"
+          "label": "HD",
+          "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
+          "label": "Link 3",
+          "url": "https://zoomoo-samsungau.amagi.tv/playlist720p.m3u8"
         }
       ],
       "web_only": false
@@ -12096,6 +11956,11 @@
         },
         {
           "headers": {},
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
+        },
+        {
+          "headers": {},
           "label": "Link 1",
           "url": "https://fta.ektv.in/live/161/master.m3u8"
         },
@@ -12116,13 +11981,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8"
+          "label": "Link 1",
+          "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8"
+          "label": "HD",
+          "url": "https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8"
         },
         {
           "headers": {},
@@ -12221,13 +12086,13 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8"
+          "label": "Link 1",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=372970&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=44a913c31dc592c8ad51e4c2474ee074fbc0&x=.m3u8"
+          "label": "Link 2",
+          "url": "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8"
         },
         {
           "headers": {},
@@ -12236,8 +12101,8 @@
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=372970&extension=m3u8&x=.m3u8"
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=82020384c021cc43a56f0fcc445fefeeead3&x=.m3u8"
         },
         {
           "headers": {},
@@ -12249,7 +12114,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/b4u_music/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -12583,13 +12448,13 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8"
+          "label": "Link 1",
+          "url": "https://cc-3cyxq80qusspd.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/d68f6612-3a4e-4ed4-9853-fc41801678d1/2.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://cc-3cyxq80qusspd.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/d68f6612-3a4e-4ed4-9853-fc41801678d1/2.m3u8"
+          "label": "Link 2",
+          "url": "https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8"
         },
         {
           "headers": {},
@@ -13013,13 +12878,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://samitaorigin.tangotv.in/MHONE/SAMITAORIGIN/index.m3u8"
+          "label": "HD",
+          "url": "https://livestream.jswk.online/playlisttest/live/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://livestream.jswk.online/playlisttest/live/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://samitaorigin.tangotv.in/MHONE/SAMITAORIGIN/index.m3u8"
         }
       ],
       "web_only": false
@@ -13223,11 +13088,6 @@
         },
         {
           "headers": {},
-          "label": "Link 5",
-          "url": "https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 1",
           "url": "https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8"
         },
@@ -13235,6 +13095,11 @@
           "headers": {},
           "label": "Link 2",
           "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "Link 5",
+          "url": "https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8"
         }
       ],
       "web_only": false
@@ -13273,13 +13138,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "720p",
-          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8"
+          "label": "Link 1",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8"
+          "label": "720p",
+          "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8"
         },
         {
           "headers": {},
@@ -13288,20 +13153,20 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bffde81aa4cf6b4226c4852f0872cfeacb1d&x=.m3u8"
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8"
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8"
+          "label": "HD",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=af5e18296e8e4842b22c6bec6d69e25071da&x=.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -13481,7 +13346,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f8f0d00e23e7e32abcb123efde627c40e6ac&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2df150b3e91413f1d2e622207439d6820239&x=.m3u8"
         },
         {
           "headers": {},
@@ -13540,13 +13405,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8"
+          "label": "Link 1",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunklist_w1461721754_b978000.m3u8"
         }
       ],
       "web_only": false
@@ -13625,13 +13490,13 @@
         },
         {
           "headers": {},
-          "label": "Link 3",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8"
+          "label": "Link 2",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8"
+          "label": "Link 3",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8"
         },
         {
           "headers": {},
@@ -13707,6 +13572,11 @@
           "headers": {},
           "label": "Link 1",
           "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD",
+          "url": "https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8"
         }
       ],
       "web_only": false
@@ -13818,7 +13688,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cnn/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cnn/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -13897,13 +13767,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8"
+          "label": "Link 1",
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+          "label": "Link 2",
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8"
         },
         {
           "headers": {},
@@ -13913,7 +13783,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=aecb8bf9d0b0efba1d989b11f07e6f8bfbf6&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4b6f6a6ae2e6f0ac0beed7f793cf932aea54&x=.m3u8"
         },
         {
           "headers": {},
@@ -13950,7 +13820,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/france_24/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/france_24/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -13979,11 +13849,6 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=123b5dec04b7f457565aaf32e946a5365189&x=.m3u8"
-        },
-        {
-          "headers": {},
           "label": "Link 1",
           "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8"
         },
@@ -13991,6 +13856,11 @@
           "headers": {},
           "label": "HD",
           "url": "https://j6nfugukcl.gpcdn.net/tile_4/master.m3u8"
+        },
+        {
+          "headers": {},
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bae6c22a89195b0892daf8b6267a0064d920&x=.m3u8"
         },
         {
           "headers": {},
@@ -14002,7 +13872,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/trt_world/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/trt_world/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -14141,11 +14011,6 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master540p.m3u8"
-        },
-        {
-          "headers": {},
           "label": "HD",
           "url": "https://english-livebkali.cgtn.com/live/encgtn_1.m3u8"
         },
@@ -14156,15 +14021,20 @@
         },
         {
           "headers": {},
+          "label": "Link 2",
+          "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master540p.m3u8"
+        },
+        {
+          "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8ab333b503382cfe35c68b8be9a5af741670&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=15e0d41b4850e34f09a0c14d7c42d1fa869a&x=.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cgtn/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/cgtn/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -14268,8 +14138,8 @@
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8"
+          "label": "Auto Backup",
+          "url": "https://tvsen5.aynaott.com/euNaV2R5/index.m3u8"
         },
         {
           "headers": {},
@@ -14278,13 +14148,13 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=AL.JAZEERA&sm=.m3u8"
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8"
         },
         {
           "headers": {},
-          "label": "Auto Backup",
-          "url": "https://tvsen5.aynaott.com/euNaV2R5/index.m3u8"
+          "label": "Link 2",
+          "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=AL.JAZEERA&sm=.m3u8"
         }
       ],
       "web_only": false
@@ -14315,21 +14185,6 @@
       "web_only": false
     },
     {
-      "category": "bd",
-      "group": "News",
-      "id": "banglar-kontho-24-4e8ccd9d",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/banglar-kantho-150x150.png",
-      "name": "Banglar Kontho 24",
-      "streams": [
-        {
-          "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
       "category": "int",
       "group": "News",
       "id": "cna-news-3465a237",
@@ -14340,26 +14195,6 @@
           "headers": {},
           "label": "Link 1",
           "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "bd",
-      "group": "News",
-      "id": "cb24-tv-bed9ef12",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/CB24-PP-LOGO-150x150.png",
-      "name": "Cb24 TV",
-      "streams": [
-        {
-          "headers": {},
-          "label": "Link 2",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-          "headers": {},
-          "label": "Link 1",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/playlist.m3u8"
         }
       ],
       "web_only": false
@@ -14393,8 +14228,8 @@
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8"
+          "label": "1080p",
+          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373189&extension=m3u8&x=.m3u8"
         },
         {
           "headers": {},
@@ -14408,15 +14243,15 @@
         },
         {
           "headers": {},
-          "label": "1080p",
-          "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:1D:12:35&stream=373189&extension=m3u8&x=.m3u8"
+          "label": "Link 2",
+          "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8"
         },
         {
           "headers": {
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -14446,7 +14281,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=540d10595a6e9e16fc767b0fe9abc2f31c77&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0f436d6354232a722bc903bff2a3c29de42a&x=.m3u8"
         },
         {
           "headers": {},
@@ -14458,7 +14293,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_sitaray/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_sitaray/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -14502,8 +14337,8 @@
         },
         {
           "headers": {},
-          "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=462baa7a4ea45d4d16d3e56bf5a18ccf38f7&x=.m3u8"
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8"
         },
         {
           "headers": {},
@@ -14512,8 +14347,8 @@
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8"
+          "label": "HD Backup",
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a8919e47e45edd22b2fd012c6bb138cbc6a3&x=.m3u8"
         },
         {
           "headers": {},
@@ -14525,7 +14360,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_masala/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/hum_masala/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         },
         {
           "headers": {},
@@ -14559,13 +14394,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "Link 1",
-          "url": "https://live.incableinternet.com/ary-digital/master.m3u8"
+          "label": "Link 2",
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8"
+          "label": "Link 1",
+          "url": "https://live.incableinternet.com/ary-digital/master.m3u8"
         }
       ],
       "web_only": true
@@ -14640,7 +14475,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e6e45f2c2eca5352a5329d71646afb4173f7&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e48f2ddbc7c2634052ead59692e5a48f2b23&x=.m3u8"
         },
         {
           "headers": {},
@@ -14710,7 +14545,7 @@
         {
           "headers": {},
           "label": "HD Backup",
-          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3f98d4ef083aa326e20a7f8d9f88863633e2&x=.m3u8"
+          "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d08aab9240345d561e38fa1fd576f34593a8&x=.m3u8"
         },
         {
           "headers": {},
@@ -14739,13 +14574,13 @@
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8"
+          "label": "Link 2",
+          "url": "http://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8"
         },
         {
           "headers": {},
-          "label": "Link 2",
-          "url": "http://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8"
+          "label": "Primary",
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8"
         },
         {
           "headers": {},
@@ -14757,7 +14592,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/dw_tv/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/dw_tv/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -14776,13 +14611,13 @@
         },
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://fta.ektv.in/live/23/master.m3u8"
+          "label": "Primary",
+          "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8"
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8"
+          "label": "HD",
+          "url": "https://fta.ektv.in/live/23/master.m3u8"
         }
       ],
       "web_only": false
@@ -14816,13 +14651,13 @@
       "streams": [
         {
           "headers": {},
-          "label": "HD",
-          "url": "https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf"
+          "label": "Primary",
+          "url": "https://epiconvh.akamaized.net/live/nazara/master.m3u8"
         },
         {
           "headers": {},
-          "label": "Primary",
-          "url": "https://epiconvh.akamaized.net/live/nazara/master.m3u8"
+          "label": "HD",
+          "url": "https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf"
         },
         {
           "headers": {},
@@ -15009,7 +14844,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/channels_news_asia/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/channels_news_asia/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15261,7 +15096,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_quran/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_quran/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15283,7 +15118,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_sunnah/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/saudi_sunnah/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15305,7 +15140,29 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_anmol/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
+        }
+      ],
+      "web_only": false
+    },
+    {
+      "category": "in",
+      "group": "Hindi Movies",
+      "id": "pictures-hd-6430fcd2",
+      "logo": "https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_c94b5f83043674fcdf5a635173a20c50_goplay_pictures_2025.png",
+      "name": "& Pictures HD",
+      "streams": [
+        {
+          "headers": {},
+          "label": "Primary",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8"
+        },
+        {
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          },
+          "label": "Primary",
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/andpicture_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15327,7 +15184,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zing_sd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zing_sd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15349,7 +15206,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15366,7 +15223,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15383,7 +15240,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15400,24 +15257,7 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/russia_today/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
-        }
-      ],
-      "web_only": false
-    },
-    {
-      "category": "in",
-      "group": "Movies",
-      "id": "pictures-hd-6430fcd2",
-      "logo": "https://assets-prod.services.toffeelive.com/QMwWnZUBtpl-Sbt7S2sx/posters/8cad9a82-842a-47bf-a060-f17011f11c07.png",
-      "name": "& Pictures HD",
-      "streams": [
-        {
-          "headers": {
-            "User-Agent": "Mozilla/5.0"
-          },
-          "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/andpicture_hd/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/russia_today/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
@@ -15434,14 +15274,14 @@
             "User-Agent": "Mozilla/5.0"
           },
           "label": "Primary",
-          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bollywood/playlist.m3u8?edge-cache-token=Expires=1798509630~Starts=1798506030~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=MCwuQTb6PJxb3m0BfkTfyvUb56MFqVIbWVpQrbMnrqsRp49nU2Y-_omUYHMq7qidbMZTKyJD47BrYy6RPhSKDA"
+          "url": "https://prod-linear-media.toffeelive.com/cdn/live/zee_bollywood/playlist.m3u8?edge-cache-token=Expires=1798556445~Starts=1798552845~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=Di8i7fB9Jx_n27sIMW5FprSPVveWmovmoe5ACxm2u0d5irgJTlfQGIulkadwhhTaA-55aCDdDuz-gLWoQfCEDQ"
         }
       ],
       "web_only": false
     }
   ],
-  "count": 613,
-  "etag_hash": "bb21705f2e970512590337d1f92286bc65875446838290475293bdddca39067d",
-  "generated_at": "2026-12-29T01:24:23Z",
+  "count": 600,
+  "etag_hash": "20190503c86381dc44e67f6a49d8bdc5de9654478a077a3469c644427a4d0346",
+  "generated_at": "2026-12-29T14:17:39Z",
   "schema_version": 1
 }
